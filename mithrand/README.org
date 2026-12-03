@@ -1,0 +1,75 @@
+* Instalación y Setup
+
+- Primer paso instalar composer en tu distribución:
+  #+begin_src
+    sudo pacman -S composer
+  #+end_src
+
+- Initialize Composer:
+  #+begin_src
+    composer init
+  #+end_src
+
+- Install Slim and Twig and other dependencies need for this project:
+  #+begin_src
+    composer require slim/slim:"^4" slim/twig-view:"^3" twig/twig:"^3"
+    composer require slim/http
+    composer require slim/psr7
+    composer require xpaw/php-minecraft-query
+    composer require intervention/image # requieress php-gd edited in the php.ini pacman -S php-gd
+  #+end_src
+
+  - Create directories for templates and public files:
+    #+begin_src
+      mkdir templates public
+    #+end_src
+
+  - Run the server
+    #+begin_src
+      php -S 127.0.0.1:8080 -t www
+    #+end_src
+
+  - Update:
+    #+begin_src
+      composer update
+    #+end_src
+
+* Como crear una seccion nueva
+
+1) Index.php
+   Crear una ruta nueva para la seccion nueva:
+   #+begin_src
+$app->get('/ejemplo', function ($request, $response, $args) {
+    $view = \Slim\Views\Twig::fromRequest($request);
+    return $view->render($response, survival/ejemplo.twig', ['name' => 'Guest']);
+});
+   #+end_src
+
+2) La plantilla
+   En la carpeta templates encontraras la pagina web diseccionada en secciones.
+   La carpeta partials contiene los elementos que compoone cada pagina web
+   En templates/plantilla.twig encontraras el codigo minimo para estructurar una nueva seccion
+   #+begin_src
+{% include 'partials/header.twig' with {'page_title': page_title} %}
+
+{% include 'partials/nav.twig' %}
+<div style="margin-top:115px"></div>
+
+<!-- Main -->
+
+
+{% include 'partials/footer.twig' %}
+
+   #+end_src
+
+   Copia y pega la plantilla con el correspondiente nombre y en la correspondiente seccion.
+   En nuestro caso es survival/ejemplo.twig
+
+* Estructura de archivos
+
+- images: contiene los archivos gimp para editar nuevos banners
+- vendor: librerias de composer
+- www: lo que se publica de cara al usuario, idex.php importante
+- templates contiene archivos twig y el codigo de cada seccion.
+  + partials: contiene los elementos parciales de cada seccion.
+    ejemplo: nav-survival.twig contiene el menu de la secciones que se componen para survival

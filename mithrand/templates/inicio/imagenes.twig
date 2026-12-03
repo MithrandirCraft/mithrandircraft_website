@@ -1,0 +1,71 @@
+{% include 'partials/header.twig' with {'page_title': page_title} %}
+{% include 'partials/nav.twig' %}
+<div style="margin-top:115px"></div>
+
+<!-- Gallery styles -->
+<link rel="stylesheet" href="/assets/css/photoswipe.min.css">
+<style>
+  #my-gallery {
+  width: 100%;
+  }
+
+  #my-gallery .gallery-item {
+  width: 200px; /* Base width */
+  margin-bottom: 5px; /* Spacing between rows */
+  }
+
+  #my-gallery img {
+  width: 100%;
+  height: auto;
+  display: block;
+  }
+</style>
+
+<!-- Gallery Body -->
+<div class="row">
+	<center><h1>Imágenes</h1>
+	<div id="my-gallery" itemscope itemtype="http://schema.org/ImageGallery">
+    {% for image in gallery_images %}
+    <a href="{{ image.src }}" data-pswp-width="{{ image.w }}" data-pswp-height="{{ image.h }}" class="gallery-item">
+      <img src="{{ image.thumb }}" alt="{{ image.title }}">
+    </a>
+    {% endfor %}
+	</div>
+	</center>
+</div>
+
+<!-- Gallery Scripts -->
+<script type="module">
+  import PhotoSwipeLightbox from 'https://cdnjs.cloudflare.com/ajax/libs/photoswipe/5.4.4/photoswipe-lightbox.esm.js';
+
+  const gallery = document.getElementById('my-gallery');
+  const items = gallery.querySelectorAll('.gallery-item');
+
+  items.forEach(item => {
+  const randomWidth = Math.random() < 0.2 ? 400 : 200;
+																			item.style.width = `${randomWidth}px`;
+
+																			// Add event listener to trigger relayout when the image loads.
+																			const img = item.querySelector('img');
+																			img.addEventListener('load', () => {
+    masonry.layout(); // Trigger relayout when an image loads.
+    });
+    });
+
+    const masonry = new Masonry(gallery, {
+    itemSelector: '.gallery-item',
+    columnWidth: 200,
+    gutter: 5,
+    fitWidth: true,
+    });
+
+    const lightbox = new PhotoSwipeLightbox({
+    gallery: '#my-gallery',
+    children: 'a',
+    pswpModule: () => import('https://cdnjs.cloudflare.com/ajax/libs/photoswipe/5.4.4/photoswipe.esm.js')
+    });
+    lightbox.init();
+</script>
+<script src="/assets/js/masonry.pkgd.min.js"></script>
+
+{% include 'partials/footer.twig' %}

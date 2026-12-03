@@ -1,0 +1,663 @@
+    /* marry */
+
+.marry {
+    float: left;
+    margin-left: 35px;
+    background-color: rgba(46, 207, 211, 0.25);
+    border-radius: 5px;
+    padding: 10px;
+    padding-top: 15px;
+    margin-bottom: 10px;
+}
+
+
+/*
+	Minimal CSS
+	minimalcss.com
+*/
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.btn {
+    background: #37d934;
+    background-image: -webkit-linear-gradient(top, #37d934, #2b99b8);
+    background-image: -moz-linear-gradient(top, #37d934, #2b99b8);
+    background-image: -ms-linear-gradient(top, #37d934, #2b99b8);
+    background-image: -o-linear-gradient(top, #37d934, #2b99b8);
+    background-image: linear-gradient(to bottom, #37d934, #2b99b8);
+    -webkit-border-radius: 28;
+    -moz-border-radius: 28;
+    border-radius: 28px;
+    text-shadow: 4px 1px 3px #666666;
+    -webkit-box-shadow: 0px 1px 3px #666666;
+    -moz-box-shadow: 0px 1px 3px #666666;
+    box-shadow: 0px 1px 3px #666666;
+    color: #000000;
+    font-size: 32px;
+    padding: 10px 20px 10px 20px;
+    padding-bottom: 0;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background: #3cb0fd;
+    background-image: -webkit-linear-gradient(top, #3cb0fd, #3498db);
+    background-image: -moz-linear-gradient(top, #3cb0fd, #3498db);
+    background-image: -ms-linear-gradient(top, #3cb0fd, #3498db);
+    background-image: -o-linear-gradient(top, #3cb0fd, #3498db);
+    background-image: linear-gradient(to bottom, #3cb0fd, #3498db);
+    text-decoration: none;
+}
+
+
+/*| Navigation |*/
+
+nav {
+    position: absolute;
+    top: 0;
+    left: 10px;
+    width: 98%;
+    background: #fff;
+    box-shadow: 0 3px 10px -2px rgba(0, 0, 0, 0.1);
+    border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+nav ul {
+    list-style: none;
+    position: relative;
+    float: left;
+    margin-right: 20px;
+    margin-left: 20px;
+    display: inline-table;
+    padding-left: 0px;
+}
+
+nav ul li {
+    float: left;
+    -webkit-transition: all .0s ease-in-out;
+    transition: all .0s ease-in-out;
+}
+
+nav ul li:hover {
+    background: rgba(0, 0, 0, 0.15);
+}
+
+nav ul li:hover>ul {
+    display: block;
+}
+
+nav ul li {
+    float: left;
+    -webkit-transition: all .2s ease-in-out;
+    transition: all .2s ease-in-out;
+}
+
+nav ul li a {
+    display: block;
+    padding: 15px 10px;
+    color: #222;
+    font-size: 11px;
+    letter-spacing: 0.5px;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+nav ul ul {
+    display: none;
+    background: #fff;
+    position: absolute;
+    top: 100%;
+    box-shadow: -3px 3px 10px -2px rgba(0, 0, 0, 0.1);
+    border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+nav ul ul li {
+    float: none;
+    position: relative;
+}
+
+nav ul ul li a {
+    padding: 7px 15px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+nav ul ul ul {
+    position: absolute;
+    left: 100%;
+    top: 0;
+}
+
+@font-face {
+    font-family: 'Minecrafter';
+    /*a name to be used later*/
+    src: url('../fonts/Minecrafter.Alt.ttf');
+    /*URL to font*/
+}
+
+@font-face {
+    font-family: 'Minecraftia-Regular';
+    /*a name to be used later*/
+    src: url('../fonts/Minecraftia-Regular.ttf');
+    /*URL to font*/
+}
+
+header {
+    z-index: 1;
+}
+
+
+/* Reset */
+
+* {
+    margin: 0;
+    padding: 0;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+}
+
+
+/* Layout */
+
+html {
+    height: 100%;
+}
+
+body {
+    background: #ffffff url("../img/fondo2.png") right top;
+    background-color: #ffffff;
+    color: #333;
+    font: 18px/30px "HelveticaNeue-Light", "HelveticaNeue", Helvetica, Arial, sans-serif;
+    height: 100%;
+}
+
+header {
+    width: 100%;
+    margin: 0 auto;
+    position: relative;
+    padding: 20px 0;
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 20px;
+}
+
+.logo {
+    font-size: 28px;
+    color: #333;
+}
+
+
+/*
+nav ul { margin: 0; }
+nav ul li { display: inline; margin-right: 4px; font-size: 16px; line-height: 30px; color: #333; }
+nav ul li a { color: #333; }
+*/
+
+.container {
+    position: relative;
+    text-align: left;
+    width: 1200px;
+    max-width: 90%;
+    margin: 0 auto;
+    background: url('../img/FooterMagma.png') left bottom repeat-x;
+    background-color: rgba(255, 255, 255, .7);
+    padding: 10px;
+    min-height: 100%;
+    height: auto !important;
+    height: 100%;
+}
+
+ul,
+ol {
+    padding-left: 18px;
+}
+
+footer {
+    border-top: 1px solid #ccc;
+    font-size: 11px;
+    line-height: 26px;
+    color: #999;
+    margin-top: 150px;
+}
+
+footer a {
+    color: #999999;
+}
+
+footer a:hover {
+    color: #105CB6;
+}
+
+footer ul li {
+    display: inline;
+    list-style: none;
+    padding-left: 20px;
+}
+
+
+/* Grid */
+
+.row {
+    width: 100%;
+    margin: 0 auto 20px auto;
+    display: inline-block;
+    position: relative;
+}
+
+.col-1,
+.col-2,
+.col-3,
+.col-4,
+.col-5,
+.col-6,
+.col-7,
+.col-8,
+.col-9,
+.col-10,
+.col-11,
+.col-12 {
+    float: left;
+    margin-right: 2%;
+}
+
+.col-4 {
+    text-align: center;
+}
+
+.row .col-1:last-child,
+.row .col-2:last-child,
+.row .col-3:last-child,
+.row .col-4:last-child,
+.row .col-5:last-child,
+.row .col-6:last-child,
+.row .col-7:last-child,
+.row .col-8:last-child,
+.row .col-9:last-child,
+.row .col-10:last-child,
+.row .col-11:last-child,
+.row .col-12:last-child {
+    margin-right: 0;
+}
+
+.row:after,
+.clearfix:after {
+    content: ".";
+    display: block;
+    height: 0;
+    clear: both;
+    visibility: hidden;
+}
+
+.list {
+    padding-left: 30px;
+}
+
+.col-1 {
+    width: 6%;
+}
+
+.col-2 {
+    width: 15%;
+}
+
+.col-3 {
+    width: 23.5%;
+}
+
+.col-4 {
+    width: 32%;
+}
+
+.col-5 {
+    width: 40%;
+}
+
+.col-6 {
+    width: 49%;
+}
+
+.col-7 {
+    width: 56.5%;
+}
+
+.col-8 {
+    width: 66%;
+}
+
+.col-9 {
+    width: 74%;
+}
+
+.col-10 {
+    width: 82.5%;
+}
+
+.col-11 {
+    width: 91%;
+}
+
+.col-12 {
+    width: 100%;
+}
+
+.texto-curas {
+    margin-bottom: 0px;
+    font-style: italic;
+    color: rgb(199, 179, 91);
+}
+
+
+/* Typography */
+
+
+/*
+a { color: #105CB6; text-decoration: none; }
+a:hover, a:focus { color: #105CB6; text-decoration: underline; }
+a:active { color: #105CB6; }
+*/
+
+h1 {
+    font-size: 30px;
+    line-height: 36px;
+    margin-bottom: 60px;
+    margin-top: 20px;
+    font-family: ;
+    line-height: 150%;
+}
+
+h2 {
+    font-size: 24px;
+    line-height: 20px;
+    margin-bottom: 20px;
+    line-height: 150%;
+}
+
+h3 {
+    font-size: 20px;
+    line-height: 20px;
+    margin-bottom: 20px;
+    line-height: 150%;
+}
+
+h4 {
+    font-size: 16px;
+    line-height: 20px;
+    margin-bottom: 20px;
+    line-height: 150%;
+    text-decoration: underline;
+}
+
+h5 {
+    font-size: 14px;
+    line-height: 20px;
+    margin-bottom: 20px;
+    line-height: 150%;
+}
+
+h6 {
+    font-size: 12px;
+    line-height: 20px;
+    margin-bottom: 20px;
+    line-height: 150%;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: #333;
+    font-family: "Minecraftia-Regular";
+}
+
+p {
+    margin-bottom: 20px;
+}
+
+.float-left {
+    float: left;
+}
+
+.float-right {
+    float: right;
+}
+
+img.float-left {
+    float: left;
+    margin: 0 20px 20px 0;
+}
+
+img.float-right {
+    float: right;
+    margin: 0 0 20px 20px;
+}
+
+img.center {
+    margin: 0 auto;
+    display: block;
+}
+
+.text-left {
+    text-align: left;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.text-right {
+    text-align: right;
+}
+
+.text-justify {
+    text-align: justify;
+}
+
+
+/* Misc */
+
+hr {
+    background-color: #ccc;
+    border: 0px;
+    color: #ccc;
+    height: 1px;
+    margin: 8px 0 20px 0;
+}
+
+pre,
+code {
+    background: #E0ECF6;
+    display: block;
+    margin-bottom: 20px;
+    padding: 10px;
+}
+
+blockquote {
+    margin: 10px 10px 20px;
+    padding: 9px;
+    background-color: #f8f8f8;
+    color: #666;
+    border-left: 5px solid #ddd;
+    font: 14px/20px Georgia, Times, serif;
+    quotes: "\201C" "\201D";
+}
+
+blockquote p {
+    margin: 0;
+}
+
+blockquote:before {
+    content: open-quote;
+    font-weight: bold;
+}
+
+blockquote:after {
+    content: close-quote;
+    font-weight: bold;
+}
+
+
+/* List */
+
+
+/*
+ul { margin-bottom: 20px; list-style-position:inside; }
+ol { margin-bottom: 20px; list-style-position:inside; }
+ul ul, ol ol { margin-bottom:0; }
+*/
+
+
+/* Form */
+
+fieldset {
+    position: relative;
+    border-top: 1px solid #ccc;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+fieldset legend {
+    font-weight: bold;
+    font-size: 16px;
+    padding: 0 5px;
+}
+
+
+/* Table */
+
+table {
+    width: 100%;
+    max-width: 100%;
+    margin-bottom: 20px;
+}
+
+table>thead>tr>th,
+table>tbody>tr>th,
+table>tfoot>tr>th,
+table>thead>tr>td,
+table>tbody>tr>td,
+table>tfoot>tr>td {
+    padding: 8px;
+    line-height: 1.42857143;
+    vertical-align: top;
+    border-top: 1px solid #ddd;
+}
+
+table>thead>tr>th {
+    vertical-align: bottom;
+    border-bottom: 2px solid #ddd;
+}
+
+table>caption+thead>tr:first-child>th,
+table>colgroup+thead>tr:first-child>th,
+table>thead:first-child>tr:first-child>th,
+table>caption+thead>tr:first-child>td,
+table>colgroup+thead>tr:first-child>td,
+table>thead:first-child>tr:first-child>td {
+    border-top: 0;
+}
+
+table>tbody+tbody {
+    border-top: 2px solid #ddd;
+}
+
+table .table {
+    background-color: #fff;
+}
+
+table col[class*="col-"] {
+    position: static;
+    display: table-column;
+    float: none;
+}
+
+table td[class*="col-"],
+table th[class*="col-"] {
+    position: static;
+    display: table-cell;
+    float: none;
+}
+
+.micro {
+    width: 30px;
+}
+
+.mini {
+    width: 50px;
+}
+
+.normal {
+    width: 80px;
+}
+
+.medio {
+    width: 120px;
+}
+
+.big {
+    width: 200px;
+}
+
+.biger {
+    width: 300px;
+}
+
+#facil {
+    background-image: url('../img/jefes/facilA.png');
+    width: 100px;
+    hegith: 10px;
+}
+
+#facil:hover {
+    background-image: url('../img/jefes/facil.jpg');
+}
+
+#medio {
+    background-image: url('../img/jefes/normalA.png');
+}
+
+#medio:hover {
+    background-image: url('../img/jefes/normal.jpg');
+}
+
+#alto {
+    background-image: url('../img/jefes/altoA.png');
+}
+
+#alto:hover {
+    background-image: url('../img/jefes/alto.jpg');
+}
+
+
+/* scroll up */
+
+.top {
+    background-color: #729fcf;
+    bottom: 2em;
+    color: #fff;
+    display: none;
+    opacity: 0.6;
+    padding: 1.5em;
+    position: fixed;
+    right: 1.5em;
+    text-decoration: none;
+}
+
+.top:hover {
+    opacity: 1;
+    transition: 1s;
+}
+
+
+/* Print */
+
+@media print {
+    * {
+        text-shadow: none !important;
+        background: transparent !important;
+        box-shadow: none !important;
+        color: #000 !important;
+    }

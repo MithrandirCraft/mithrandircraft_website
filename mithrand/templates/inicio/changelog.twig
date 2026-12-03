@@ -1,0 +1,47 @@
+{% include 'partials/header.twig' with {'page_title': page_title} %}
+
+{% include 'partials/nav.twig' %}
+<div style="margin-top:115px"></div>
+
+<!-- Main -->
+<center><h2>Changelog</h2></center>
+{% if discord_messages %}
+<ul>
+    {% for message in discord_messages|reverse %}
+    <li>
+        <strong>{{ message.author.global_name ? message.author.global_name : message.author.username }}:</strong>
+        <p>Content: <code>{{ message.content|escape }}</code></p>
+        {% if message.embeds|length > 0 %}
+        <div class="embeds">
+            {% for embed in message.embeds %}
+            {% if embed.description %}<p>Embed Description: {{ embed.description }}</p>{% endif %}
+            {# ... more embed data ... #}
+            {% endfor %}
+        </div>
+        {% elseif message.attachments|length > 0 %}
+        <p>Attached file(s)</p>
+        {# ... display attachments ... #}
+        {% endif %}
+        <small>({{ message.timestamp|date('Y-m-d H:i:s') }})</small>
+        {% if message.reactions|length > 0 %}
+        <div class="reactions">
+            {% for reaction in message.reactions %}
+            <span>
+                {% if reaction.emoji.id %}
+                <img src="https://cdn.discordapp.com/emojis/{{ reaction.emoji.id }}.png" alt="{{ reaction.emoji.name }}" style="width: 20px; height: 20px;">
+                {% else %}
+                {{ reaction.emoji.name }}
+                {% endif %}
+                ({{ reaction.count }})
+            </span>
+            {% endfor %}
+        </div>
+        {% endif %}
+    </li>
+    {% endfor %}
+</ul>
+{% else %}
+<p>Failed to fetch Discord messages.</p>
+{% endif %}
+
+{% include 'partials/footer.twig' %}

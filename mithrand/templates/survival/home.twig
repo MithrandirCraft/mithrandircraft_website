@@ -1,0 +1,96 @@
+{% include 'partials/header.twig' with {'page_title': page_title} %}
+
+{% include 'partials/nav-survival.twig' %}
+<div style="margin-top:115px"></div>
+
+<div class="row">
+	<div class="col-12">
+		<h2>Detalles sobre Survival:</h2>
+		<ul class="list">
+			<li>Modo de juego relativamente pacifico. "Impermeabilizado", donde podrás jugar MC Survival con diversas modificaciones que enriquecen el juego.</li>
+			<li>Modo de juego: Survival</li>
+			<li>Dificultad global del servidor (todos los mapas): 3 (Hard)</li>
+			<li>Mundos:</li>
+			<ul class="list">
+				<li>Survival: 10000 x 10000 bloques de ancho y amplio de barrera con x0 z0 como centro.</li>
+				<li>Survival_nether: 2500 x 2500 bloques de ancho y amplio con x0 z0 como centro. No se puede sobrepasar el techo de bedrock.</li>
+				<li>Survival_the_end: 2500 x 2500 bloques ancho y amplio con x0 z0 como centro.</li>
+			</ul>
+			<li>Extras:</li>
+			<ul class="list">
+				<li>Sistema de reclamo de terrenos.</li>
+				<li>Expiración de reclamos por inactividad a partir de 90 días de inactividad de dueñ@. El contenido del claim no se elimina, por lo tanto es libre de ser greefeado.</li>
+				<li>Sistema de intercambios (tradeos) avanzado por uso de npc vendedores tanto públicos como fijos, e intercambios directos por interfaz</li>
+				<li>Posibilidad de encontrarse con Minijefes y Jefes custom. Con drops custom.</li>
+				<li>Posibilidad de encontrarse con Armas y armaduras superiores a nivel V (máximo) y con atributos especiales.</li>
+				<li>Cabezas de jugadores y mayor variedad de cabezas de mobs.</li>
+				<li>Zonas custom designadas a PvP, sin perdida de items y experiencia, pero (seguramente) si durabilidad de armadura.</li>
+				<li>Nether y The End. Dragona respawneable.</li>
+				<li>Regeneraciónes automáticas de todas las chunks, intervaladas a 6 meses, pero desincronizadas entre mundos.</li>
+				<li>Las zonas protegidas por claim no son regeneradas. Adicionalmente cualquier chunk visitada a 7 días de un regen, tampoco será regenerada.</li>
+				<li>Reproducción natural de animales limitada para prevenir excesos en granjas.</li>
+				<!--<br>
+				<li>Mobs (Monstruos) desactivados:</li>
+				<ul class="list">
+					<li>~</li>
+				</ul>
+				<li>Items en lista negra (desactivados):</li>
+				<ul class="list">
+					<li>~</li>
+				</ul> -->
+			<br>
+			<li>Las cabezas en Survival presentan distintos porcentajes de posibilidad de aparición tras derrotar a su respectivo mob (esta posibilidad aumenta un 10% con encantamiento saqueo). Por el bien de la sanidad mental administrativa, no se mostrarán más en la web estos porcentajes.</li>
+			<!--
+					<br>
+			<li>Nerfeo de spawners: Los spawners de bloque presentan diversos nerfs respeto al porcentaje de aparición Vanilla de cada mob, que sería 100%. En la siguiente lista se muestran únicamente los spawner afectados que se pueden comprar en tienda, pero incluso los que no son de donación también reciben nerfeos preventivos.</li>
+			<ul class="list">
+				<li>(Survival) Zombie: Frecuencia 90/100 (-10% respeto a vanilla)</li>
+				<li>(Survival) Araña: Frecuencia 90/100 (-10% respeto a vanilla)</li>
+				<li>(Survival) Esqueleto: Frecuencia 65/100 (-35% respeto a vanilla)</li>
+				<li>(Survival) Creeper: Frecuencia 60/100 (-40% respeto a vanilla)</li>
+				<li>(Survival) Gallina: Frecuencia 90/100 (-10% respeto a vanilla)</li>
+				<li>(Survival) Cerdo: Frecuencia 90/100 (-10% respeto a vanilla)</li>
+				<li>(Survival) Vaca: Frecuencia 90/100 (-10% respeto a vanilla)</li>
+				<li>(Survival) Oveja: Frecuencia 90/100 (-10% respeto a vanilla)</li>
+				<li>(Survival) Enderman: Frecuencia 40/100 (-60% respeto a vanilla)</li>
+				<li>(Survival) Blaze: Frecuencia 60/100 (-40% respeto a vanilla)</li>
+				<li>(Survival) Magma Cube: Frecuencia 30/100 (-70% respeto a vanilla)</li>
+				<li>(Survival) Slime: Frecuencia 40/100 (-60% respeto a vanilla)</li>
+			</ul>
+</li>
+-->
+<br>
+<li>Nerfeo sobre aldeanos, aldeas, y mecanicas de intercambios con aldeanos en aldeas: Los aldeanos presentan un conjunto de nerfs destinados a prevenir el desbalance de la economía del juego.</li>
+	<ul class="list">
+		<li>Curación de aldeanos zombie, y reproducción de aldeanos activas con nerfs detallados en los siguientes puntos.</li>
+		<li>Solo 1 de cada 2 aldeanos zombie serán curados, los demás se convertirán en vindicador.</li>
+		<li>Solo 1 de cada 20 aldeanos bebé nacerán tras completarse una reproducción.</li>
+		<li>1 de cada 2 aldeanos que pierda el trabajo no se convertirá en vindicador.</li>
+		<li>1 de cada 4 libros encantados ofrecido por un aldeano será tradeable.</li>		
+		<li>Los aldeanos de nivél maestro recargarán sus trades con mucha más rareza tras X número de interacciones.</li>
+		<li>Todos los trades con aldeanos generados naturalmente tienen sus existencias máximas reducidas a la mitad. De acuerdo con el comportamiento vanilla, estas existencias máximas se resetean entre 1 y 2 veces al día de minecraft.</li>
+	</ul>
+	<br>
+<li>Ajustes en drop rates:</li>
+	<ul class="list">
+		<li>VINDICATOR: Esmeralda: Se aplica un 25% de posibilidad de drop (dentro de la posibilidad vanilla).</li>
+		<li>PILLAGER: Esmeralda: Se aplica un 25% de posibilidad de drop (dentro de la posibilidad vanilla).</li>
+		<li>EVOKER: Esmeralda: Se aplica un 25% de posibilidad de drop (dentro de la posibilidad vanilla).</li>
+		<li>EVOKER: Totem de inmortalidad: Se aplica un 5% de posibilidad de drop (dentro de la posibilidad vanilla).</li>
+		<li>HOMBRE CERDO ZOMBIE (Que no haya spawneado naturalmente, por huevo, o de un spawner): Lingote de oro: Se aplica un 25% de posibilidad de drop (dentro de la posibilidad vanilla).</li>
+		<li>HOMBRE CERDO ZOMBIE (Que no haya spawneado naturalmente, por huevo, o de un spawner): Pepita de oro: Se aplica un 5% de posibilidad de drop (dentro de la posibilidad vanilla).</li>
+		<li>HOMBRE CERDO ZOMBIE (Que no haya spawneado naturalmente, por huevo, o de un spawner): Experiencia: Desactivada.</li>
+	</ul>
+	<br> 
+<li>La aparición de Phantom está reducida, y Alas fantasmales (élitros especiales) tienen 1% de probabilidad de drop por parte de Phantom grandes.</li>
+</ul>
+
+<br>
+<br>
+
+</ul>
+</div>
+</div>
+
+
+{% include 'partials/footer.twig' %}

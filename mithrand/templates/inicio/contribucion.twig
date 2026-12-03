@@ -1,0 +1,36 @@
+{% include 'partials/header.twig' with {'page_title': page_title} %}
+
+{% include 'partials/nav.twig' %}
+<div style="margin-top:115px"></div>
+
+<!-- Main -->
+<div class="col-12">
+	<h2 class="text-center">Sistema de contribución</h2>
+	<p>Los siguientes botones están aquí para facilitar aportaciones a miebros del rango contribuyente, si no formas parte del rango, puedes suscribirte igualmente si quieres, estarás garantizando que el servidor siga funcionando.</p>
+	<br>
+</div>
+<div class="text-center">
+	<div id="paypal-button-container"></div>
+	<script src="https://www.paypal.com/sdk/js?client-id=AYr-JoDUIlX7Vm_r34fF_mCk0bdNDNwq4e3C51i74OS6IItbs1ukAvX22JJmlgCyvQm87FHwfkOMgZbE&vault=true&intent=subscription" data-sdk-integration-source="button-factory"></script>
+	<script>
+		paypal.Buttons({
+		style: {
+		shape: 'rect',
+		color: 'gold',
+		layout: 'vertical',
+		label: 'subscribe'
+		},
+		createSubscription: function(data, actions) {
+		return actions.subscription.create({
+		'plan_id': 'P-8BW62634799784138L7VWCSQ'
+		});
+		},
+		onApprove: function(data, actions) {
+		alert(data.subscriptionID);
+		}
+		}).render('#paypal-button-container');
+	</script>
+</div>
+
+
+{% include 'partials/footer.twig' %}

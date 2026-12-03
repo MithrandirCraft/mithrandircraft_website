@@ -1,0 +1,112 @@
+{% include 'partials/header.twig' with {'page_title': page_title} %}
+
+{% include 'partials/nav-factions.twig' %}
+<div style="margin-top:115px"></div>
+
+<!-- Main -->
+<!-- Features -->
+<section class="marry">
+	<center><h1>Curas con derechos eclesiasticos</h1></center>
+	<div>
+		<div class="row">
+			<div class="col-12">
+				<ul class="actions">
+					<center>Ordenados por los 25 con más bodas realizadas</center>
+				</ul>
+
+				<!-- Curas -->
+				<h2 id="cargando-curas">Cargando Curas...</h2>
+				<table id="tabla-curas">
+					<td id="fila-no-usada"></td>
+				</table>
+				<br>
+
+				<div class="text-center">
+					<h1>Últimas bodas</h1>
+				</div>
+				<h2 id="cargando-parejas">Cargando Parejas...</h2>
+				<table id="tabla-parejas">
+					<tr>
+            <th>Jugador 1</th>
+            <th></th>
+            <th>Jugador 2</th>
+            <th>Cura que los caso</th>
+					</tr>
+				</table>
+
+			</div>
+		</div>
+	</div>
+</section>
+
+<script>
+	document.addEventListener('DOMContentLoaded', function() {
+  // Petición para "curas"
+  fetch('/consultas?tipo=curas')
+  .then(response => response.json())
+  .then(curas => {
+  const tabla = document.getElementById('tabla-curas');
+  let columna = 1;
+  const maximoColumnas = 5;
+  let fila = '<tr>';
+    let filaFinalisada = false;
+
+    curas.forEach(cura => {
+    const nuevoCura = `
+    <td style="text-align: center;">
+      <img src='https://cravatar.eu/avatar/${cura.priestName}'/>
+      <p style='margin-bottom: 0px'>${cura.priestName}</p>
+      <p style='color:#b1ddab'>${cura.weddingsNumber} bodas </p>
+    </td>
+    `;
+
+    if (columna <= maximoColumnas) {
+									 fila += nuevoCura;
+									 columna++;
+									 filaFinalisada = false;
+									 } else {
+									 tabla.insertAdjacentHTML('beforeend', fila);
+									 columna = 1;
+									 fila = '<tr>';
+									 filaFinalisada = true;
+									 }
+									 });
+
+									 if (!filaFinalisada) {
+									 for (let i = maximoColumnas - columna; i <= maximoColumnas; i++) {
+																															 fila += '<td></td>';
+																															 }
+																															 fila += '</tr>';
+																															 tabla.insertAdjacentHTML('beforeend', fila);
+																															 }
+
+																															 document.getElementById('fila-no-usada').remove();
+																															 tabla.style.display = '';
+																															 document.getElementById('cargando-curas').style.display = 'none';
+																															 });
+
+																															 // Petición para "parejas"
+																															 fetch('/consultas?tipo=parejas')
+																															 .then(response => response.json())
+									 .then(parejas => {
+      const tabla = document.getElementById('tabla-parejas');
+
+      parejas.forEach(pareja => {
+      const nuevaPareja = `
+      <tr>
+        <td><img src='https://cravatar.eu/avatar/${pareja.player1Name}'/> &nbsp;${pareja.player1Name}</td>
+        <td><img src='/images/Heart.png'/></td>
+        <td><img src='https://cravatar.eu/avatar/${pareja.player2Name}'/> &nbsp;${pareja.player2Name}</td>
+        <td><img src='https://cravatar.eu/avatar/${pareja.priestName}'/> &nbsp;${pareja.priestName}</td>
+      </tr>
+      `;
+      tabla.insertAdjacentHTML('beforeend', nuevaPareja);
+      });
+
+      tabla.style.display = '';
+      document.getElementById('cargando-parejas').style.display = 'none';
+			});
+			});
+</script>
+
+{% include 'partials/footer.twig' %}

@@ -1,0 +1,1180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+	<link rel="shortcut icon" href="/assets/img/favicon.ico" />
+	<title>mithrandircraft.es</title>
+
+	<meta name="description" content="Network de servidores de minecraft pvp españoles">
+	<link href="/assets/css/minimal.css" rel="stylesheet">
+	<link rel="stylesheet" href="/assets/css/light.css" />
+	<link rel="stylesheet" href="/assets/css/rrssb.css" />	
+
+<script>
+function startTime() {
+    var today=new Date();
+    var h=today.getHours();
+    var m=today.getMinutes();
+    var s=today.getSeconds();
+    m = checkTime(m);
+    s = checkTime(s);
+    document.getElementById('txt').innerHTML = h+":"+m+":"+s;
+    var t = setTimeout(function(){startTime()},500);
+}
+
+function checkTime(i) {
+    if (i<10) {i = "0" + i};  // add zero in front of numbers < 10
+    return i;
+}
+</script>
+<a href="#" class="top">&uarr;</a>
+<body  onload="startTime()">
+<div class="container">
+	<a name="top"></a>
+	<header style="margin-bottom:50px;">
+		<div class="float-right">
+		</div>
+		<div class="row"><div class="col-12"><a href="http://www.mithrandircraft.es"><img class="center" src="/assets/img/BannerWeb.png"></a></div></div>
+			<div class="row"><div class="col-12">
+				<nav role='navigation' class="menu">
+				  <ul>
+					<li><a href="/" class="text-center"><img class="center" src="/assets/img/iconosbarra/indice.png">Inicio</a></li>
+					<li><a href="#" class="text-center"><img class="center" src="/assets/img/iconosbarra/informacion.png">Info </a>
+					  <ul>
+						<li><a href="/informacion" class="text-center"><img class="center" src="/assets/img/iconosbarra/informacion.png">Info</a></li>
+						<li><a href="/comojugar" class="text-center"><img class="center" src="/assets/img/iconosbarra/comojugar.png">Como Jugar</a></li>
+						<li><a href="/staff" class="text-center"><img class="center" src="/assets/img/iconosbarra/staff.png">Staff</a></li>
+						<li><a href="/normas" class="text-center"><img class="center" src="/assets/img/iconosbarra/normas.png">Normas</a></li>
+					  </ul>
+					</li>
+					<li><a href="#" class="text-center"><img class="center" src="/assets/img/iconosbarra/catalogos.png">Catalogos</a>
+					  <ul>
+						<li><a href="/comandos" class="text-center"><img class="center" src="/assets/img/iconosbarra/comandos.png">Comandos</a></li>
+                        <li><a href="/economia" class="text-center"><img class="center" src="/assets/img/iconosbarra/economia.png">Economia</a></li>
+					  </ul>
+					</li>
+					<li><a href="http://mithrandircraft.enjin.com/tienda" class="text-center"><img class="center" src="/assets/img/iconosbarra/tienda.png">Tienda</a></li>
+					<li><a href="/descargas" class="text-center"><img class="center" src="/assets/img/iconosbarra/descargas.png">Descargas</a></li>
+					<li><a href="/imagenes" class="text-center"><img class="center" src="/assets/img/iconosbarra/imagenes.png">Imágenes</a></li>
+					<li><a href="/faq" class="text-center"><img class="center" src="/assets/img/iconosbarra/faq.png">FAQ</a></li>
+					<li><a href="https://mithrandircraft.fandom.com/es/wiki/MithrandirCraft_Wiki" class="text-center"><img class="center" src="/assets/img/iconosbarra/foro.png">Wiki</a></li>
+                    <li><a href="/rankingsurvival.php" class="text-center"><img class="center" src="/assets/img/iconosbarra/ranking.png">Ranking</a></li>
+                    <li><a href="/baneados" class="text-center"><img class="center" src="/assets/img/iconosbarra/baneados.png">Baneados</a></li>
+                    <li><a href="/marry" class="text-center"><img class="center" src="/assets/img/iconosbarra/bodas.png">Bodas</a></li>
+                    <li><a href="/votar" class="text-center"><img class="center" src="/assets/img/iconosbarra/votar.png">Votar</a></li>
+				  </ul>
+				</nav>
+			</div>
+		</div> 
+	</header>
+    <br>
+	<div class="text-center">
+		<h1>Pon un poco de magia en tu vida</h1>
+	</div>
+
+	<div class="row">
+		<div class="col-12">
+			<h2>¿Que son las magias?</h2>
+					<p>Las magias son habilidades especiales que pueden ser utilizadas durante el juego. Muchas de ellas tienen usos prácticos durante el PvP, y pueden ser ejecutadas (casteadas) mediante un objeto asignado por defecto, o mediante el comando /cast [magia]. Existen 2 formas de tener magias: Permanentemente y por Pergaminos (Scrolls) Ambas tinencias pueden consumir maná y requisitos (items/objetos). Puedes revisar las distintas magias existentes en el listado completo mas abajo</p>
+		</div>
+	</div>
+
+	<hr>	
+
+	<div class="row">
+		<div class="col-12">
+			<h2>¿Como consigo magias?</h2>
+				<ul>
+					<li>La mayoría de magias pueden ser obtenidas por donación, a cambio de créditos de donación que puedes cambiar en áreas especificas del servidor donde juegues:<a href="http://mithrandircraft.enjin.com"> http://mithrandircraft.enjin.com</a></li>
+                    <li>Puedes conseguir creditos de donación votando, y cambiarlos en la tienda de donación: /vote</li>			
+					<li>Hay magias permanentes escondidas en lugares públicos como spawns, areas de jefes, pueblos...</li>
+					<li>Existen varias tiendas NPC en el pueblo de /warp pueblo, que venden algunos tipos de pergaminos magicos a cambio de esmeraldas u objetos, aunque estos son bastante caros y los Vendedores se encuentran algo escondidos.</li>
+					<li>En /warp parkour, puedes conseguir hasta 3 magias permanentes gratuitas, superando la sala 5 puedes conseguir Recalll, y tras la sala 10: Mark.</li>
+					<li>Finalmente, aunque menos probable, durante eventos también pueden llegar a repartirse pergaminos magicos.</li>
+				</ul>
+		</div>
+	</div>
+
+	<hr>
+
+	<div class="row">
+		<div class="col-12">
+			<h2>¿Como se cuanta, y que magia/s tengo?</h2>
+			<p>Para revisar tu maná (puntos que se consumen al usar magias y son autoregenerables, permitiéndote usar la magia) escribe /mana. En algunos casos, sobretodo al usar magias permanentes, es bastante probable que aparezca la barra de maná por si sola mostrando el maná restante tras ser consumido por la magia...</p>
+			<p>Tu mana se regenera 5 puntos cada 100 ticks del servidor (5 segundos) y puedes regenerarlo también usando un Bloque De Lapislazuli (Pocion de Mana) Cooldown 5 min.</p>
+			<p>Puedes obtener una lista con todas las magias que conoces escribiendo: /cast list, y obtener información mas detallada como su efecto o requisitos con: /cast help [magia]</p>
+		</div>
+	</div>
+
+	<hr>
+
+	<div class="row">
+		<div class="col-12">
+			<h2>¿Como utilizo una magia?</h2>
+					<p>Magias permanentes: Puedes castearlas con /cast [magia] o si lo prefieres utilizar un objeto para ejecutarlo con mayor precisión. Cada magia dispone de un objeto de uso predeterminado, revisa que objeto está adjudicado a tu magia. Para utilizarla ten el objeto correspondiente en la mano y circula por las distintas magias asignadas a este objeto con click derecho. Una vez tengas la magia que desees seleccionada con el objeto en la mano, haz click derecho (si es necesario en la dirección que convenga) y de este modo efectuarás la magia :)</p>
+					<p>Pergaminos Magicos: Es tan fácil como tener el pergamino en la mano y hacer click derecho en la dirección necesaria ¡Revisa atentamente el numero de usos restantes de tu pergamino!</p>
+		</div>
+	</div>
+
+	<div class="text-center">
+		<h1>Listado y catalogo de magias</h1>
+		<p><i>Última actualización: 18/07/2019</i></p>
+	</div>
+<br>
+<ul>
+<li>
+<ul>
+<li><a href="#toc_0" rel="nofollow">Magias Comunes</a>
+<li><a href="#toc_5" rel="nofollow">Estos objetos pueden utilizarse para usar magias rápidamente si conoces la magia permanente.</a></li>
+</ul>
+<br>
+<br>
+
+<h2 id="toc_0">Magias arcanas de MithrandirCraft</h2>
+
+<table>
+<thead>
+<tr>
+<th>Magia</th>
+<th>Descripción</th>
+<th>Maná</th>
+<th>Requisitos</th>
+<th>Duarción</th>
+<th>Reset</th>
+<th>Alcance</th>
+</tr>
+</thead>
+
+<tbody>
+<tr bgcolor="#C0C0C0";>
+<td>/cast cleanse</td>
+<td>Cura tus estados negativos</td>
+<td>30</td>
+<td></td>
+<td>Instantaneo</td>
+<td>60 s</td>
+<td></td>
+</tr>
+
+<tr>
+<td>/cast cripple</td>
+<td>Causa el efecto lentitud de nivel 5 al objetivo impidiendole prácticamente el movimiento</td>
+<td>10</td>
+<td></td>
+<td>100 s</td>
+<td>15 s</td>
+<td>20 bloques</td>
+</tr>
+
+<tr bgcolor="#C0C0C0";>
+<td>/cast disarm</td>
+<td>Desarma al jugador objetivo, su arma cae al suelo, pero regresa a él al terminar el tiempo de duración. El arma debe ser una de las siguientes: blaze rod, palo, libro, hueso, espada de madera, oro, hierro o diamante y arco.</td>
+<td>20</td>
+<td></td>
+<td>100 s</td>
+<td>15 s</td>
+<td>20 bloques</td>
+</tr>
+
+<tr>
+<td>/cast enderchest</td>
+<td>Abre tu enderchest estés donde estés, sin necesidad de usar el cofre.</td>
+<td>50</td>
+<td>Ender Pearl x1</td>
+<td>Instantaneo</td>
+<td>300 s</td>
+<td></td>
+</tr>
+
+<tr bgcolor="#C0C0C0";>
+<td>/cast entomb</td>
+<td>Encarcela al objetivo en una jaula de cristál, si se trata de un jugador, este puede romper la jaula para salir.</td>
+<td>15</td>
+<td></td>
+<td>20 s</td>
+<td>8 s</td>
+<td>15 bloques</td>
+</tr>
+
+<tr>
+<td>/cast gills</td>
+<td>Hace aparecer un casco de cristal en tu cabeza + branqueas, que te permiten respirar bajo el agua</td>
+<td>50</td>
+<td>Caña de azucar x1 cada x s</td>
+<td>Indefinida</td>
+<td>60 s</td>
+<td></td>
+</tr>
+
+<tr bgcolor="#C0C0C0";>
+<td>/cast haze</td>
+<td>Marea al jugador objetivo, el cual ve su pantalla distorsionada</td>
+<td>10</td>
+<td></td>
+<td>200 s</td>
+<td>15 s</td>
+<td>20 bloques</td>
+</tr>
+
+<tr>
+<td>/cast heal</td>
+<td>Cura al jugador objetivo (10 puntos = 5 corazones de vida)</td>
+<td>10</td>
+<td></td>
+<td>Instantaneo</td>
+<td>0 s</td>
+<td>12 bloques</td>
+</tr>
+
+<tr bgcolor="#C0C0C0";>
+<td>/cast invisibility</td>
+<td>Aplica invisibilidad absoluta sobre el usuario (los demás jugadores y mobs no te ven en absoluto.Tus armas, armadura, o cualquier otro objeto que lleves también se vuelven invisibles)</td>
+<td>25 + 15 cada 3 s</td>
+<td></td>
+<td>10 s</td>
+<td>100 s</td>
+<td></td>
+</tr>
+
+<tr>
+<td>/cast minion</td>
+<td>Invoca un muerto para asistirte.</td>
+<td>30</td>
+<td>Hueso x2</td>
+<td>60 s</td>
+<td>60 s</td>
+<td></td>
+</tr>
+
+<tr bgcolor="#C0C0C0";>
+<td>/cast prayer</td>
+<td>Reza para recupera 10 puntos de tu propia vida (5 corazones enteros)</td>
+<td>10</td>
+<td></td>
+<td>Instantaneo</td>
+<td>15 s</td>
+<td></td>
+</tr>
+
+<tr>
+<td>/cast repair</td>
+<td>Repara 100 puntosrepartidos entre tus objetos en cualquier parte del inventario que esté dañado.</td>
+<td>60</td>
+<td>Lingote de herro x2 Lingote de oro x2</td>
+<td>Instantaneo</td>
+<td>300 s</td>
+<td></td>
+</tr>
+
+<tr bgcolor="#C0C0C0";>
+<td>/cast roar</td>
+<td>Atrae la atención de los enemigos cercanos, obligandoles a atacarte</td>
+<td>10</td>
+<td></td>
+<td>Instantaneo</td>
+<td>15 s</td>
+<td>8 bloques</td>
+</tr>
+
+<tr>
+<td>/cast shadowstep</td>
+<td>Al clickar sobre un jugador objetivo, apareces a su espalda.</td>
+<td>10</td>
+<td></td>
+<td>Instantaneo</td>
+<td>0 s</td>
+<td>15 bloques</td>
+</tr>
+
+<tr bgcolor="#C0C0C0";>
+<td>/cast stealth</td>
+<td>Te haces invisible a los ojos de los mobs.</td>
+<td>15</td>
+<td></td>
+<td>20 s</td>
+<td>60 s</td>
+<td>100%</td>
+</tr>
+
+<tr>
+<td>/cast volley</td>
+<td>Dispara una rafaga de 10 flechas donde clickes (estas flechas no pueden recogerse)</td>
+<td>20</td>
+<td>flecha x2</td>
+<td>Instantaneo</td>
+<td>45 s</td>
+<td>30 bloques</td>
+</tr>
+
+<tr bgcolor="#C0C0C0";>
+<td>/cast wall</td>
+<td>Crea una pared de 3(altura)x5(ancho) como elemento defensivo</td>
+<td>12</td>
+<td>Piedra x2</td>
+<td>15 s</td>
+<td>15 s</td>
+<td>3x5 bloques</td>
+</tr>
+
+<tr>
+<td>/cast silence</td>
+<td>Silencia al jugador objetivo, de modo que no podrá usar ninguna magia (solo podrá usar /cast help y /cast list)</td>
+<td>15</td>
+<td></td>
+<td>200 s</td>
+<td>0 s</td>
+<td>10 bloques</td>
+</tr>
+
+<tr bgcolor="#C0C0C0";>
+<td>/cast clarity</td>
+<td>Despeja tu mente y aumenta la regeneración de maná de forma temporal.</td>
+<td>10</td>
+<td></td>
+<td>60 s</td>
+<td>300 s</td>
+<td></td>
+</tr>
+
+<tr>
+<td>/cast combust</td>
+<td>Prende fuego al objetivo, causando 1 de daño por cada tick.</td>
+<td>10</td>
+<td></td>
+<td>100 ticks</td>
+<td>10 s</td>
+<td>20 bloques</td>
+</tr>
+
+<tr bgcolor="#C0C0C0";>
+<td>/cast blind</td>
+<td>Cega al jugador objetivo, el cual ve su radio de visón reducido drásticamente.</td>
+<td>10</td>
+<td></td>
+<td>200 s</td>
+<td>15 s</td>
+<td>20 bloques</td>
+</tr>
+
+<tr>
+<td>/cast fireball</td>
+<td>Dispara una bola de fuego mas potente que una normal.</td>
+<td>10</td>
+<td></td>
+<td>Instantaneo</td>
+<td>5 s</td>
+<td>30 bloques (max)</td>
+</tr>
+
+<tr bgcolor="#C0C0C0";>
+<td>/cast poison</td>
+<td>Causa el efecto envenenamiento sobre el objetivo</td>
+<td>12</td>
+<td></td>
+<td>100 s</td>
+<td>15 s</td>
+<td>20 bloques</td>
+</tr>
+
+<tr>
+<td>/cast mark</td>
+<td>Marca una localización como respawn privado. (ESTA MAGIA SE COMPLEMENTA CON RECALL)</td>
+<td>75</td>
+<td>Redstone x5 Lingote de hierro x5</td>
+<td>Instantaneo</td>
+<td></td>
+<td>43200 s</td>
+</tr>
+
+<tr bgcolor="#C0C0C0";>
+<td>/cast anvil</td>
+<td>Dispara un anvil (yunque) hacia la direción que mires.</td>
+<td>Yunque (Anvil) x1</td>
+<td>Instantaneo</td>
+<td>10 s</td>
+<td>Dependiendo del angulo de visón</td>
+<td></td>
+</tr>
+
+<tr>
+<td>/cast armor</td>
+<td>Otorga una armadura de diamante encantada temporal, al usuario. No funciona si ya llevas una armadura puesta.</td>
+<td>25</td>
+<td>Pepita de oro x1</td>
+<td>30 s</td>
+<td>0 s tras finalizar su uso anterior</td>
+<td></td>
+</tr>
+
+<tr bgcolor="#C0C0C0";>
+<td>/cast blink</td>
+<td>Te teleporta a una corta distancia.</td>
+<td>15</td>
+<td></td>
+<td>Instantaneo</td>
+<td>8 s</td>
+<td>25 bloques</td>
+</tr>
+
+<tr>
+<td>/cast build</td>
+<td>Construir con ciertos bloques a distancia (El bloque que vaya a ser colocado, debe encontrarse en el primer slot de la barra selectora, empezando por la izquierda).</td>
+<td>5</td>
+<td></td>
+<td>Instantaneo</td>
+<td>2 s</td>
+<td>25 bloques</td>
+</tr>
+
+<tr bgcolor="#C0C0C0";>
+<td>/cast capture</td>
+<td>Captura el monstruo al cual estés mirando, convirtiendolo en un huevo generador.</td>
+<td>0</td>
+<td></td>
+<td>Instantaneo</td>
+<td>60 s</td>
+<td></td>
+</tr>
+
+<tr>
+<td>/cast carpet</td>
+<td>Hace aparezer una alfombra de cristal a tus pies (dura 2 min), la cual se moverá contigo si te mueves, también funciona saltando, de modo que puedes &#39;&#39;volar&#39;&#39;.</td>
+<td>50 por uso y 20 cada 50 bloques</td>
+<td>Pluma x5 por uso y x1 cada 50 bloques</td>
+<td>2 min</td>
+<td>30 s</td>
+<td></td>
+</tr>
+
+<tr bgcolor="#C0C0C0";>
+<td>/cast confusion</td>
+<td>Provoca que los monstruos cercanos se confundan, y empiezen a atacarse entre si.</td>
+<td>30</td>
+<td></td>
+<td>∞</td>
+<td>30 s</td>
+<td>20 bloques</td>
+</tr>
+
+<tr>
+<td>/cast conjure</td>
+<td>Hace aparezer ingredientes para realizar pociones</td>
+<td>0</td>
+<td></td>
+<td>Instantaneo</td>
+<td>600 s</td>
+<td></td>
+</tr>
+
+<tr bgcolor="#C0C0C0";>
+<td>/cast dowseredstone</td>
+<td>Determina si hay redstone cerca tuyo. El rango es bastante corto, de modo que tiene utilidad si estás minando.</td>
+<td>35</td>
+<td>piedra x2</td>
+<td>Instantaneo</td>
+<td>60 s</td>
+<td>10 bloques</td>
+</tr>
+
+<tr>
+<td>/cast dowselapislazuli</td>
+<td>Determina si hay lapislazuli cerca tuyo. El rango es bastante corto, de modo que tiene utilidad si estás minando.</td>
+<td>35</td>
+<td>piedra x2</td>
+<td>Instantaneo</td>
+<td>60 s</td>
+<td>10 bloques</td>
+</tr>
+
+<tr bgcolor="#C0C0C0";>
+<td>/cast dowseiron</td>
+<td>Determina si hay hierro cerca tuyo. El rango es bastante corto, de modo que tiene utilidad si estás minando.</td>
+<td>35</td>
+<td>piedra x2</td>
+<td>Instantaneo</td>
+<td>60 s</td>
+<td>10 bloques</td>
+</tr>
+
+<tr>
+<td>/cast dowsediamond</td>
+<td>Determina si hay diamante cerca tuyo. El rango es bastante corto, de modo que tiene utilidad si estás minando.</td>
+<td>35</td>
+<td>piedra x2</td>
+<td>Instantaneo</td>
+<td>60 s</td>
+<td>10 bloques</td>
+</tr>
+
+<tr bgcolor="#C0C0C0";>
+<td>/cast dowseemerald</td>
+<td>Determina si hay esmeralda cerca tuyo. El rango es muy corto, de modo que tiene utilidad si estás minando.</td>
+<td>35</td>
+<td>piedra x2</td>
+<td>Instantaneo</td>
+<td>60 s</td>
+<td>10 bloques</td>
+</tr>
+
+<tr>
+<td>/cast drainlife</td>
+<td>Roba 2 puntos de vida al jugador objetivo, y da esos puntos al usuario.</td>
+<td>10</td>
+<td></td>
+<td>Instantaneo</td>
+<td>5 s</td>
+<td>15 bloques</td>
+</tr>
+
+<tr bgcolor="#C0C0C0";>
+<td>/cast empower</td>
+<td>Aumenta el poder de tus magias de ataque</td>
+<td>15 cada 10 usos, después, 5</td>
+<td></td>
+<td>30 s</td>
+<td>120 s</td>
+<td></td>
+</tr>
+
+<tr>
+<td>/cast explode</td>
+<td>Causa una explosión como la de un tnt, pero no crea un crater.</td>
+<td>40</td>
+<td>Polvora x1</td>
+<td>Instantaneo</td>
+<td>30 s</td>
+<td>25 bloques</td>
+</tr>
+
+<tr bgcolor="#C0C0C0";>
+<td>/cast explosivearrow</td>
+<td>Dispara una flecha que al impactar con cualquier cosa, causa una explosión.</td>
+<td>25</td>
+<td>Polvora x1 Flecha x1</td>
+<td>Instantaneo</td>
+<td>30 s</td>
+<td>25 bloques (max)</td>
+</tr>
+
+<tr>
+<td>/cast farm</td>
+<td>Hace crecer tus cosechas por fases, una fase por cada uso.</td>
+<td>75</td>
+<td>Semilla x2</td>
+<td>Instantaneo</td>
+<td>10 s</td>
+<td>radio de 3 bloques</td>
+</tr>
+
+<tr bgcolor="#C0C0C0";>
+<td>/cast firebomb</td>
+<td>Bomba de fuego.</td>
+<td>60</td>
+<td></td>
+<td>Instantaneo</td>
+<td>hasta que estalle</td>
+<td>30 bloques</td>
+</tr>
+
+<tr>
+<td>/cast firenova</td>
+<td>Crea una onda expansiva de fuego alrededor del usuario.</td>
+<td>15</td>
+<td></td>
+<td>Varios ticks</td>
+<td>10 s</td>
+<td>5 bloques</td>
+</tr>
+
+<tr bgcolor="#C0C0C0";>
+<td>/cast flamewalk</td>
+<td>Prende fuego a cualquier jugador o mob cercano a ti.</td>
+<td>25 y 10 ocasionales</td>
+<td>Carbón x2</td>
+<td>120 s</td>
+<td>30 s</td>
+<td>8 bloques</td>
+</tr>
+
+<tr>
+<td>/cast food</td>
+<td>Te regenera 2.5 de hambre.</td>
+<td>25</td>
+<td></td>
+<td>Instantaneo</td>
+<td>30 s</td>
+<td></td>
+</tr>
+
+<tr bgcolor="#C0C0C0";>
+<td>/cast forcebomb</td>
+<td>Empuja a mobs y jugadores al acercarte (automaticamente).</td>
+<td>30</td>
+<td></td>
+<td>15 bloques</td>
+<td>8 s</td>
+<td>3 bloques</td>
+</tr>
+
+<tr>
+<td>/cast forcepush</td>
+<td>Empuja al objetivo hacia atrás con una fuerza de 30 y ligeramente hacia el aire con una fuerza de 20.</td>
+<td>30</td>
+<td></td>
+<td>instantaneo</td>
+<td>8 s</td>
+<td>10 bloques</td>
+</tr>
+
+<tr bgcolor="#C0C0C0";>
+<td>/cast forcetoss</td>
+<td>Lanza al objetivo hacia arriba con una fuerza de 30.</td>
+<td>10</td>
+<td></td>
+<td>Instantaneo</td>
+<td>5 s</td>
+<td>15 bloques</td>
+</tr>
+
+<tr>
+<td>/cast freeze</td>
+<td>Dispara una rafaga de 25 bolas de nieve inflingiendo lentitud por escarcha de nivel 3.</td>
+<td>10</td>
+<td>Bola de Nieve x1</td>
+<td>8 s (lentitud)</td>
+<td>5 s</td>
+<td>Según angulo</td>
+</tr>
+
+<tr bgcolor="#C0C0C0";>
+<td>/cast frostwalk</td>
+<td>Te permite andar sobre el agua congelandola.</td>
+<td>50</td>
+<td>Bola de nieve x1 (Cada 25 bloques)</td>
+<td>25 bloques</td>
+<td>30 s</td>
+<td>radio de 2x2 bloques</td>
+</tr>
+
+<tr>
+<td>/cast gate</td>
+<td>Te teleporta a la sala superior de la tienda VIP, ignorando cualquier restricción de tiempo. (Solo funciona en el mundo principal. MithrandirCraft)</td>
+<td>50</td>
+<td>Lingote de hierro x1 Redstone x1</td>
+<td>Instantaneo</td>
+<td>0 s</td>
+<td>cualquier distancia</td>
+</tr>
+
+<tr bgcolor="#C0C0C0";>
+<td>/cast geyser</td>
+<td>Crea un geyser a los pies de tu objetivo, causa 2 puntos de daño + sin contar el daño por posible caída.</td>
+<td>10</td>
+<td></td>
+<td>2 s</td>
+<td>0 s</td>
+<td>20 bloques</td>
+</tr>
+
+<tr>
+<td>/cast haste</td>
+<td>Aplica velocidad de movimiento de nivel 3 al usuario</td>
+<td>25</td>
+<td></td>
+<td>60 s</td>
+<td>0 s</td>
+<td></td>
+</tr>
+
+<tr bgcolor="#C0C0C0";>
+<td>/cast invulnerability</td>
+<td>Aplica invulnerabilidad ante los siguientes daños (entre otros): Explosión de bloques, Contacto, Ahogamiento, Ataque de entidades, Eplosión de entidades, Caída, Fuego, Quemaduras, Lava, Rayos, Magia, Veneno, Proyectiles, Hambruna, Aplastamiento, Vortice, Wither(Marchitación).</td>
+<td>30 + 15 al recibir daño</td>
+<td></td>
+<td>15 s</td>
+<td>220 s</td>
+<td></td>
+</tr>
+
+<tr>
+<td>/cast leap</td>
+<td>Causa un gran salto al usuario hacia la direccón que mire el usuario</td>
+<td>15</td>
+<td></td>
+<td>Instantaneo</td>
+<td>10 s</td>
+<td></td>
+</tr>
+
+<tr bgcolor="#C0C0C0";>
+<td>/cast levitate</td>
+<td>Eleva del suelo al jugador o mob objetivo, el movimiento de levitacón es bastante irregular e incontrolable. (Existen formas para huir de levitación, como /spawn, /f home o esperar a que termine el SP del usuario) Se aplica daño de impacto contra el suelo si el objetivo contacta con él. El usuario también puede moverse mientras utiliza esta habilidad.</td>
+<td>30</td>
+<td>Pluma x2</td>
+<td>15 s</td>
+<td>30 s</td>
+<td>12 bloques</td>
+</tr>
+
+<tr>
+<td>/cast lifewalk</td>
+<td>Crecen flores, hierbas y avetos a los pies del usuario al andar</td>
+<td>25</td>
+<td>Flor amarilla x1 Rosa roja x1 + 1 flor cada 25 s</td>
+<td>∞</td>
+<td>0 s</td>
+<td></td>
+</tr>
+
+<tr bgcolor="#C0C0C0";>
+<td>/cast lightning</td>
+<td>Hace caer un rayo en el punto que estés mirando.</td>
+<td>15</td>
+<td></td>
+<td>Instantaneo</td>
+<td>15</td>
+<td>20 bloques</td>
+</tr>
+
+<tr>
+<td>/cast lightwalk</td>
+<td>Al caminar, aparece un bloque de glowstone a tus pies que te ilumina y sigue.</td>
+<td>25</td>
+<td>Antorchas x3 + 1 antorcha ocasionalmente</td>
+<td>Indefinida</td>
+<td>0 s</td>
+<td></td>
+</tr>
+
+<tr bgcolor="#C0C0C0";>
+<td>/cast lilywalk</td>
+<td>Aparecen hojas de loto, que te permiten caminar sobre agua.</td>
+<td>40</td>
+<td>Hoja de loto (Lily) x1 +1 hoja de loto ocasionalmente</td>
+<td>Indefinida</td>
+<td>30 s</td>
+<td>3x3 hojas</td>
+</tr>
+
+<tr>
+<td>/cast mana</td>
+<td>Restaura maná al coste de tu vida &gt; 2 vidas = 25 mana.</td>
+<td>25?</td>
+<td></td>
+<td>Instantaneo</td>
+<td>3 s</td>
+<td></td>
+</tr>
+
+<tr bgcolor="#C0C0C0";>
+<td>/cast missile</td>
+<td>Dispara un missil de particulas que persiguen al objetivo</td>
+<td>0</td>
+<td></td>
+<td>20 s</td>
+<td>0 s</td>
+<td>1.5 bloques</td>
+</tr>
+
+<tr>
+<td>/cast moon</td>
+<td>Acelera el tiempo haciendo que la luna salga de inmediato.</td>
+<td>75</td>
+<td>Lapislazuli x8 Cristales de Prismarina x1</td>
+<td>Instantaneo</td>
+<td>30 m</td>
+<td></td>
+</tr>
+
+<tr bgcolor="#C0C0C0";>
+<td>/cast pain</td>
+<td>Inflinge 3 corazones y medio de daño real (7 puntos de daño real) al objetivo (ignorando armadura) al coste de quitarte medio corazón a ti.</td>
+<td>10</td>
+<td>1 punto de vida (medio corazón)</td>
+<td>Instantaneo</td>
+<td>10 s</td>
+<td>10 bloques</td>
+</tr>
+
+<tr>
+<td>/cast phase</td>
+<td>Traspasa un maximo de 2 bloques al instante en cualquier dirección (tanto horizontalmente como verticalmente)</td>
+<td>90</td>
+<td></td>
+<td>Instantaneo</td>
+<td>300 s</td>
+<td>5 bloques</td>
+</tr>
+
+<tr bgcolor="#C0C0C0";>
+<td>/cast purge</td>
+<td>Elimina todos los monstruos que se encuentren a tu alrededor. (No funciona con jefes)</td>
+<td>50</td>
+<td></td>
+<td>Instantaneo</td>
+<td>60 s</td>
+<td>8 bloques</td>
+</tr>
+
+<tr>
+<td>/cast reach</td>
+<td>Coloca y destruye bloques a larga distancia, manipulas el mundo a tu alrededor.</td>
+<td>50</td>
+<td></td>
+<td>60 s</td>
+<td>120 s</td>
+<td>15 bloques</td>
+</tr>
+
+<tr bgcolor="#C0C0C0";>
+<td>/cast recall</td>
+<td>Te teleporta a la localización marcada previamente. (ESTA MAGIA SE COMPLEMENTA CON MARK)</td>
+<td>75</td>
+<td>Lingote de hierro x1</td>
+<td>5 s</td>
+<td>300 s</td>
+<td></td>
+</tr>
+
+<tr>
+<td>/cast reflect</td>
+<td>Devuelve reflectado un ataque magico dirigido a ti</td>
+<td>30 + 20 por magia reflectada</td>
+<td></td>
+<td>3 reflects</td>
+<td>30 s</td>
+<td></td>
+</tr>
+
+<tr bgcolor="#C0C0C0";>
+<td>/cast safefall</td>
+<td>Te permite caer a grandes alturas sin tomar daño.</td>
+<td>20</td>
+<td>Pluma x1 cada vez que caes</td>
+<td>300 s</td>
+<td>60 s</td>
+<td></td>
+</tr>
+
+<tr>
+<td>/cast spellhaste</td>
+<td>Reduce los tiempos de calentamiento y enfriamiento de tus magias en un 50%.</td>
+<td>25</td>
+<td></td>
+<td>15 s</td>
+<td>60 s</td>
+<td></td>
+</tr>
+
+<tr bgcolor="#C0C0C0";>
+<td>/cast stonevision</td>
+<td>Puedes ver una corta distancia através de roca (Muy util para minar)</td>
+<td>50</td>
+<td>Piedra x2 Cristal x2</td>
+<td>30 s</td>
+<td>60 s</td>
+<td>4 bloques de radio</td>
+</tr>
+
+<tr>
+<td>/cast storm</td>
+<td>Hace caer un rayo encima de todos los enemigos cercanos. (también invisibles)</td>
+<td>35</td>
+<td></td>
+<td>Instantaneo</td>
+<td>19 s</td>
+<td>radio de x10 horizontalmente y x5 verticalmente.</td>
+</tr>
+
+<tr bgcolor="#C0C0C0";>
+<td>/cast stormblock</td>
+<td>Hace aparecer un bloque que ataca a los enemigos que se acerquen.</td>
+<td>0</td>
+<td></td>
+<td>5 pulsaciones</td>
+<td>30 s</td>
+<td>15 bloques</td>
+</tr>
+
+<tr>
+<td>/cast sun</td>
+<td>Acelera el tiempo haciendo que el sol salga de inmediato.</td>
+<td>75</td>
+<td>Polvo de Glowstone x8, Reloj x1</td>
+<td></td>
+<td>30 m</td>
+<td></td>
+</tr>
+
+<tr bgcolor="#C0C0C0";>
+<td>/cast summon</td>
+<td>Invoca a un jugador.</td>
+<td>50</td>
+<td>Redstone x3, Lingote de hierro x3</td>
+<td>15 s (ritual de llamada)</td>
+<td>90 s</td>
+<td>Cualquier distancia</td>
+</tr>
+
+<tr>
+<td>/cast switch</td>
+<td>Cambia tu posición con la de otro jugador cercano.</td>
+<td>10</td>
+<td></td>
+<td>Instantaneo</td>
+<td>6 s</td>
+<td>hay que estar algo cerca (?)</td>
+</tr>
+
+<tr bgcolor="#C0C0C0";>
+<td>/cast transmute</td>
+<td>Transmuta hierro a oro</td>
+<td>0</td>
+<td></td>
+<td>Instantaneo</td>
+<td>0 s</td>
+<td>10 bloques</td>
+</tr>
+
+<tr>
+<td>/cast telekinesis</td>
+<td>Acciona a distancia botones y palancas a distancia.</td>
+<td>5</td>
+<td></td>
+<td>Instantaneo</td>
+<td>15 s</td>
+<td>25 bloques</td>
+</tr>
+
+<tr bgcolor="#C0C0C0";>
+<td>/cast tree</td>
+<td>Hace crecer un arbol allá donde estés mirando</td>
+<td>10</td>
+<td>Sapling x1 (Arbusto/arbol joven)</td>
+<td>Instantaneo</td>
+<td>5 s</td>
+<td>15 bloques</td>
+</tr>
+
+<tr>
+<td>/cast walkway</td>
+<td>Despliega una pasarela por la cual puedes andar sobre madera y ascender por escaleras según como mires.</td>
+<td>50 + 15 cada 15 bloques</td>
+<td>Madera x1 cada 15 bloques</td>
+<td>2 min</td>
+<td>60 s</td>
+<td>6 bloques (tamaño de la pasarela)</td>
+</tr>
+
+<tr bgcolor="#C0C0C0";>
+<td>/cast water</td>
+<td>Origina un punto de agua que puede propagarse.</td>
+<td>10</td>
+<td></td>
+<td>200 s</td>
+<td>120 s</td>
+<td>8 bloques</td>
+</tr>
+
+<tr>
+<td>/cast waterwalk</td>
+<td>Te permite andar sobre el agua.</td>
+<td>25</td>
+<td>Barco x1 y cada 50 bloques x1 hoja de loto (LilyPad)</td>
+<td>60 s</td>
+<td>0 s</td>
+<td></td>
+</tr>
+
+<tr bgcolor="#C0C0C0";>
+<td>/cast windwalk</td>
+<td>Te permite volar</td>
+<td>30 + 25 cada 15 s</td>
+<td>Pluma x2 (feather) + Pluma x1 cada 15 s</td>
+<td>15 s</td>
+<td>0 s</td>
+<td></td>
+</tr>
+
+<tr>
+<td>/cast zap</td>
+<td>Destruye cualquier bloque menos aire y bedrock al instante.</td>
+<td>5</td>
+<td></td>
+<td>Instantaneo</td>
+<td>1 s</td>
+<td>15 bloques</td>
+</tr>
+
+<tr bgcolor="#C0C0C0";>
+<td>/cast gianttree</td>
+<td>Crea un arbol gigante.</td>
+<td>50</td>
+<td>sapling x5</td>
+<td>Instantaneo</td>
+<td>300 s</td>
+<td>20 bloques</td>
+</tr>
+
+<tr>
+<td>/cast torcharrow</td>
+<td>Hace que tus flechas sean de fuego.</td>
+<td>25</td>
+<td>Antorcha x3</td>
+<td>600 s</td>
+<td>10 s</td>
+<td></td>
+</tr>
+
+<tr bgcolor="#C0C0C0";>
+<td>/cast zeus</td>
+<td>Hace caer un rayo que causa una gran explosión a coste de 3 puntos de vida (1 corazón y medio).</td>
+<td>60</td>
+<td>Oro x1</td>
+<td>Instantaneo</td>
+<td>120 s</td>
+<td>Como lightning y explode</td>
+</tr>
+</tbody>
+</table>
+
+<br>
+<br>
+
+<h1 id="toc_4">Objetos de casteo (Objetos de magia rápida)</h1>
+
+<h2 id="toc_5">Estos objetos pueden utilizarse para usar magias rápidamente si conoces la magia permanente.</h2>
+
+<table>
+<thead>
+<tr>
+<th>Objeto</th>
+<th>Magia/s</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+<td><img src="/assets/img/items/Blazerod.png" alt=""></td>
+<td>Anvil, Blind, Combust, Cripple, Disarm, Drainlife, Entomb, Explode, Explosivearrow, Fireball, Firebomb, Forcebomb, Forcetoss, Freeze, Geyser, Haze, Lightning, Missile, Poison, Silence, Storm, Stormblock, Volley, Zeus, Disguise(X), Blink, Build, Heal, Leap, Mark, Phase, Prayer, Reach, Recall, Shadowstep, Summon, Switch, Telekinesis, Wall, Water, Zap, Transform(X)</td>
+</tr>
+
+<tr>
+<td><img src="/assets/img/items/Bone.png" alt=""></td>
+<td>Capture, Confussion, Firenova, Forcepush, Invisibility, Levitate, Mana, Minion, Stealth, Hocus(X)</td>
+</tr>
+
+<tr>
+<td><img src="/assets/img/items/Book.png" alt=""></td>
+<td>Armor, Carpet, Clarity, Cleanse, Conjure, Dowse, Empower, Enderchest, Farm, Flamewalk, Food, Frostwalk, Gills, Haste, Invulnerability, Lifewalk, Likywalk, Moon, Repair, Roar, Safefall, Spellhaste, Stonevision, Sun, Walkway, Waterwalk, Windwalk</td>
+</tr>
+
+<tr>
+<td><img src="/assets/img/items/gold_boots.png" alt=""></td>
+<td>Lightwalk</td>
+</tr>
+
+<tr>
+<td>Sin objeto</td>
+<td>Firechain, Gate, Purge, Reflect, Transmute, Tree, Gianttree, Torcharrow</td>
+</tr>
+</tbody>
+</table>
+
+	
+
+
+<!-- Footer -->
+	<footer>
+		<div class="row">
+			<div class="col-10">
+					&copy; MithrandirCraft | Web editor <a href="https://github.com/BlackBeemo">Beemo</a> | template based on <a href="http://minimalcss.com">Minimal</a>
+			</div>
+		</div>
+	</footer><!-- footer -->
+
+
+<script src="//www.google-analytics.com/analytics.js" async=""></script>
+	<script src="/assets/js/jquery.min.js"></script>
+	<script src="/assets/js/imagelightbox.min.js"></script>
+
+	<script>
+	  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+	  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+	  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+	  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+	  ga('create', 'UA-53895125-1', 'auto');
+	  ga('send', 'pageview');
+
+	</script>
+	<script>
+	$(document).ready(function() {
+		var offset=250, // At what pixels show Back to Top Button
+		scrollDuration=300; // Duration of scrolling to top
+		    $(window).scroll(function() {
+			if ($(this).scrollTop() > offset) {
+		            $('.top').fadeIn(500); // Time(in Milliseconds) of appearing of the Button when scrolling down.
+		            } else {
+			$('.top').fadeOut(500); // Time(in Milliseconds) of disappearing of Button when scrolling up.
+			}
+		});
+
+		// Smooth animation when scrolling
+		$('.top').click(function(event) {
+		event.preventDefault();
+		        $('html, body').animate({
+			    scrollTop: 0}, scrollDuration);
+		            })
+		});
+	</script>
+	<script>
+	$( function() {
+			// ACTIVITY INDICATOR
+		var activityIndicatorOn = function() {
+				$( '<div id="imagelightbox-loading"><div></div></div>' ).appendTo( 'body' );
+			},
+			activityIndicatorOff = function() {
+				$( '#imagelightbox-loading' ).remove();
+			},
+
+			// ARROWS
+			arrowsOn = function( instance, selector ) {
+				var $arrows = $( '<button type="button" class="imagelightbox-arrow imagelightbox-arrow-left"></button><button type="button" class="imagelightbox-arrow imagelightbox-arrow-right"></button>' );
+				$arrows.appendTo( 'body' );
+				$arrows.on( 'click touchend', function( e ) {
+					e.preventDefault();
+					var $this	= $( this ),
+						$target	= $( selector + '[href="' + $( '#imagelightbox' ).attr( 'src' ) + '"]' ),
+						index	= $target.index( selector );
+					if( $this.hasClass( 'imagelightbox-arrow-left' ) ) {
+						index = index - 1;
+						if( !$( selector ).eq( index ).length )
+							index = $( selector ).length;
+					}
+					else {
+						index = index + 1;
+						if( !$( selector ).eq( index ).length )
+							index = 0;
+					}
+					instance.switchImageLightbox( index );
+					return false;
+				});
+			},
+			arrowsOff = function() {
+				$( '.imagelightbox-arrow' ).remove();
+			};
+
+		//	WITH ACTIVITY INDICATION
+		$( 'a[data-imagelightbox="a"]' ).imageLightbox( {
+			onLoadStart:	function() { activityIndicatorOn(); },
+			onLoadEnd:		function() { activityIndicatorOff(); },
+			onEnd:	 		function() { activityIndicatorOff(); }
+		});
+	});
+
+</script>
+</div>
+</body>
+</html>

@@ -1,0 +1,92 @@
+{% include 'partials/header.twig' with {'page_title': page_title} %}
+
+{% include 'partials/nav-survival.twig' %}
+<div style="margin-top:115px"></div>
+
+<!-- Main -->
+
+<center><h1>Clanes</h1></center>
+  <div id="table-container"></div>
+
+<script>
+// Specify the URL of your JSON endpoint and the ID of the container element
+const jsonUrl = '/guilds';
+const containerId = 'table-container'; // Replace with the actual ID of your container element
+
+// Define the readable column names
+const readableColumnNames = {
+  "GuildName": "Guild",
+  "TotalActivityPoints": "Puntos de actividad",
+  "WeeklyActivityPoints": "Puntos de activdad semanales",
+  "Dens": "Propietarios de",
+  "LastRelevantActivityTime": "Ultima activdad"
+};
+
+async function main() {
+  try {
+    const response = await fetch(jsonUrl);
+    if (!response.ok) {
+      throw new Error(`HTTP error! status: ${response.status}`);
+    }
+    const data = await response.json();
+
+    if (!data.ok || !Array.isArray(data.rows) || data.rows.length === 0 || !Array.isArray(data.columns) || data.columns.length === 0) {
+      document.getElementById(containerId).textContent = "No valid data to display.";
+      console.error("Invalid JSON structure:", data);
+      return;
+    }
+
+    const originalHeaders = data.columns;
+    const rowData = data.rows;
+
+    // Create the table element
+    const table = document.createElement('table');
+
+    // Create the table header row with readable names
+    const thead = document.createElement('thead');
+    const headerRow = document.createElement('tr');
+    originalHeaders.forEach(headerKey => {
+      const th = document.createElement('th');
+      th.textContent = readableColumnNames[headerKey] || headerKey; // Use readable name if available, otherwise use original
+      headerRow.appendChild(th);
+    });
+    thead.appendChild(headerRow);
+    table.appendChild(thead);
+
+    // Create the table body rows
+    const tbody = document.createElement('tbody');
+    rowData.forEach(rowValues => {
+      const row = document.createElement('tr');
+      rowValues.forEach(cellValue => {
+        const cell = document.createElement('td');
+        cell.textContent = cellValue;
+        row.appendChild(cell);
+      });
+      tbody.appendChild(row);
+    });
+    table.appendChild(tbody);
+
+    // Get the container and append the table
+    const tableContainer = document.getElementById(containerId);
+    if (tableContainer) {
+      // Clear any existing content in the container
+      tableContainer.innerHTML = '';
+      tableContainer.appendChild(table);
+    } else {
+      console.error(`Container element with ID '${containerId}' not found.`);
+    }
+
+  } catch (error) {
+    console.error("Error fetching or processing JSON:", error);
+    const tableContainer = document.getElementById(containerId);
+    if (tableContainer) {
+      tableContainer.textContent = `Error: ${error.message}`;
+    }
+  }
+}
+
+// Call the main asynchronous function to execute the logic
+main();
+</script>
+
+{% include 'partials/footer.twig' %}
