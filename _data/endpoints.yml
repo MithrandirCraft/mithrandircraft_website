@@ -1,0 +1,14 @@
+# Public endpoints used by the client-side JavaScript.
+#
+# The original PHP application proxied these requests from the server. Once the
+# site is hosted on GitHub Pages there is no PHP runtime, so the browser calls
+# the upstream services directly. Those services must allow CORS and, because
+# GitHub Pages is served over HTTPS, they should also expose HTTPS.
+#
+# If they are only reachable over HTTP/without CORS, put an HTTPS reverse proxy
+# in front of them and change the URLs below.
+consultas: "http://play.mithrandircraft.es:4000/mithrandircraft/api/v1"
+consultas_key: "EStmSd9zXJzUoABZyo9QCzBus1JKh4ZlCkobQbKO4de62GYTUeGNI6FUdeaO"
+guilds: "http://play.mithrandircraft.es:8001/guilds.json?sql=select+GuildName%2C+TotalActivityPoints%2C+WeeklyActivityPoints%2C+Dens+from+Guilds+order+by+ID+limit+101"
+factions_stats: "http://play.mithrandircraft.es:8001/stats.json?sql=select%0D%0A++*%0D%0Afrom%0D%0A++stats%0D%0AORDER+BY%0D%0A++kills+desc"
+minecraft_status: "https://api.mcsrvstat.us/3/play.mithrandircraft.es"

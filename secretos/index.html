@@ -1,0 +1,87 @@
+---
+layout: default
+title: Secretos
+nav: survival
+published: false
+---
+
+<main id="page-content">
+  <section class="secretos">
+    <h2>Secretos Múltiples 🗝️</h2>
+
+    <div id="secret-error" style="display: none; color: red; border: 1px solid red; padding: 10px; margin-bottom: 15px;"></div>
+
+    <div id="secret-form-wrapper">
+      <p>Introduce uno de los códigos secretos para ver el contenido:</p>
+      <form id="secret-form">
+        <label for="code">Código:</label>
+        <input type="password" id="code" name="code" required autocomplete="off">
+        <button type="submit">Desbloquear</button>
+      </form>
+    </div>
+
+    <div id="markdown-output" class="markdown-content" style="display: none;"></div>
+  </section>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/lib/marked.umd.min.js"></script>
+<script>
+  (function () {
+    // SHA-256 hashes of the unlock codes. Keeping hashes instead of the plain
+    // codes avoids showing them directly in the page source.
+    var secrets = {
+      '572c847d4836b2b9401814469e1b6d8b5e322ac05507d56d00720e49e8b10308': {
+        file: '{{ '/markdown/monopotito.md' | relative_url }}',
+        title: 'monopotito'
+      }
+    };
+
+    function sha256(value) {
+      if (!window.crypto || !window.crypto.subtle) {
+        return Promise.reject(new Error('Tu navegador no soporta Web Crypto.'));
+      }
+      var data = new TextEncoder().encode(value);
+      return window.crypto.subtle.digest('SHA-256', data).then(function (buffer) {
+        return Array.prototype.map.call(new Uint8Array(buffer), function (byte) {
+          return byte.toString(16).padStart(2, '0');
+        }).join('');
+      });
+    }
+
+    function showError(message) {
+      var box = document.getElementById('secret-error');
+      box.textContent = message;
+      box.style.display = 'block';
+    }
+
+    document.getElementById('secret-form').addEventListener('submit', function (event) {
+      event.preventDefault();
+      var code = document.getElementById('code').value.trim();
+      var errorBox = document.getElementById('secret-error');
+      errorBox.style.display = 'none';
+
+      sha256(code).then(function (hash) {
+        var secret = secrets[hash];
+        if (!secret) {
+          showError('Código incorrecto. Inténtalo de nuevo.');
+          return;
+        }
+
+        return fetch(secret.file).then(function (response) {
+          if (!response.ok) {
+            throw new Error('No se encontró el archivo asociado al código.');
+          }
+          return response.text();
+        }).then(function (markdown) {
+          var output = document.getElementById('markdown-output');
+          var content = '# Desbloqueado: ' + secret.title + '\n\n' + markdown;
+          output.innerHTML = marked.parse(content);
+          output.style.display = 'block';
+          document.getElementById('secret-form-wrapper').style.display = 'none';
+        });
+      }).catch(function (error) {
+        showError(error.message || 'No se pudo desbloquear el contenido.');
+      });
+    });
+  })();
+</script>

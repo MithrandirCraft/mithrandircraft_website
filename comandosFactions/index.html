@@ -1,0 +1,657 @@
+---
+layout: default
+title: "Comandos de Factions"
+nav: factions
+---
+<!-- Main -->
+<div class="text-center">
+	<h1>Lista de comandos de Factions</h1>
+	<p><i>Última actualización: 01/07/2026</i>
+</div>
+
+<p>&lt;Campos obligatorios&gt; [Campos opcionales]</p>
+<p>Puedes encontrar comandos que quizá no estén escritos en esta lista, dentro del juego, si escribes / y luego tabulador, o completar comandos con propuestas del tabulador, pero los comandos de esta lista siempre deberían funcionar. Si no es así, reportanoslo en discord!</p>
+<p>Aliases, simplificaciones, y variables de cada comando se muestran separados por comas.</p>
+
+<div class="row">
+	<div class="col-6">
+		<h2><span style="color:green;">Facciones</span></h2>
+		<i>Comando base: <b>/f</b> (alias: /fac, /faction). Estructura tu facción, reclama territorio y haz alianzas o guerras.</i>
+		<table width="489" border="1">
+			<tr>
+				<td>/f create &lt;nombre&gt;</td>
+				<td>Crea una nueva facción con el nombre que elijas. Pasas a ser su propietari@.</td>
+			</tr>
+			<tr>
+				<td>/f info [facción]</td>
+				<td>Muestra información sobre tu facción, o sobre la facción especificada.</td>
+			</tr>
+			<tr>
+				<td>/f list</td>
+				<td>Lista todas las facciones del servidor.</td>
+			</tr>
+			<tr>
+				<td>/f power</td>
+				<td>Consulta el poder de tu facción. El poder se acumula con miembros activos y se gasta al reclamar territorio o al morir; si cae por debajo del coste de tus claims, tu facción queda <span style="color:red;">vulnerable</span> a asedios.</td>
+			</tr>
+			<tr>
+				<td>/f rename &lt;nombre&gt;</td>
+				<td>Renombra tu facción.</td>
+			</tr>
+			<tr>
+				<td>/f icon</td>
+				<td>Copia el objeto que tengas en la mano y lo usa como icono de tu facción.</td>
+			</tr>
+			<tr>
+				<td>/f delete</td>
+				<td>Elimina (disuelve) tu facción. Solo el/la propietari@.</td>
+			</tr>
+			<tr>
+				<td>/f help</td>
+				<td>Muestra el menú de ayuda de facciones.</td>
+			</tr>
+			<tr>
+				<td>/f invite &lt;jugador/a&gt; &lt;rango&gt;</td>
+				<td>Invita a un/a jugador/a a tu facción <b>con el rango indicado</b>. El rango es <b>obligatorio</b> (Member, Elder, Admin u Owner) — mira la tabla <b>Rangos de facción</b> justo debajo. Ejemplo: <i>/f invite Steve Member</i></td>
+			</tr>
+			<tr>
+				<td>/f invites</td>
+				<td>Muestra todas las invitaciones que has recibido y no han expirado.</td>
+			</tr>
+			<tr>
+				<td>/f inviteaccept &lt;facción&gt;</td>
+				<td>Acepta una invitación para unirte a una facción.</td>
+			</tr>
+			<tr>
+				<td>/f invitediscard &lt;facción&gt;</td>
+				<td>Descarta una invitación para unirte a una facción.</td>
+			</tr>
+			<tr>
+				<td>/f join &lt;facción&gt;</td>
+				<td>Únete a una facción (según su modo de unión).</td>
+			</tr>
+			<tr>
+				<td>/f joinMode</td>
+				<td>Cambia el modo de unión de tu facción (quién y cómo puede entrar).</td>
+			</tr>
+			<tr>
+				<td>/f leave</td>
+				<td>Abandona tu facción.</td>
+			</tr>
+			<tr>
+				<td>/f members</td>
+				<td>Muestra los miembros de tu facción.</td>
+			</tr>
+			<tr>
+				<td>/f kick &lt;jugador/a&gt;</td>
+				<td>Expulsa a un/a jugador/a de tu facción.</td>
+			</tr>
+			<tr>
+				<td>/f rank</td>
+				<td>Accede a los comandos de rangos de la facción (asignar/gestionar rangos y permisos de miembros).</td>
+			</tr>
+			<tr>
+				<td>/f ban &lt;jugador/a&gt;</td>
+				<td>Banea a un/a jugador/a de tu facción, impidiendo que vuelva a unirse.</td>
+			</tr>
+			<tr>
+				<td>/f unban &lt;jugador/a&gt;</td>
+				<td>Retira el baneo de facción, permitiéndole unirse de nuevo.</td>
+			</tr>
+			<tr>
+				<td>/f claim</td>
+				<td>Reclama el chunk en el que te encuentras para tu facción (consume poder).</td>
+			</tr>
+			<tr>
+				<td>/f unclaim</td>
+				<td>Libera el chunk reclamado en el que te encuentras.</td>
+			</tr>
+			<tr>
+				<td>/f map</td>
+				<td>Muestra un mapa de los chunks reclamados a tu alrededor.</td>
+			</tr>
+			<tr>
+				<td>/f sethome</td>
+				<td>Establece el hogar de tu facción.</td>
+			</tr>
+			<tr>
+				<td>/f home</td>
+				<td>Te teletransporta al hogar de tu facción.</td>
+			</tr>
+			<tr>
+				<td>/f wilderness</td>
+				<td>Te teletransporta a una ubicación aleatoria en territorio salvaje (sin reclamar).</td>
+			</tr>
+			<tr>
+				<td>/f ally &lt;facción&gt;</td>
+				<td>Propone una alianza a otra facción.</td>
+			</tr>
+			<tr>
+				<td>/f allyaccept &lt;facción&gt;</td>
+				<td>Acepta una propuesta de alianza.</td>
+			</tr>
+			<tr>
+				<td>/f allies</td>
+				<td>Lista todos los aliados de tu facción.</td>
+			</tr>
+			<tr>
+				<td>/f enemies</td>
+				<td>Lista todos los enemigos de tu facción.</td>
+			</tr>
+			<tr>
+				<td>/f war &lt;facción&gt;</td>
+				<td>Declara la guerra a otra facción.</td>
+			</tr>
+			<tr>
+				<td>/f chat [modo]</td>
+				<td>Alterna el chat al que envías tus mensajes (facción / global). Con un modo, lo fija directamente.</td>
+			</tr>
+		</table>
+
+		<h3><span style="color:green;">Rangos de facción</span></h3>
+		<p>Cada facción tiene 4 rangos por defecto (de menor a mayor jerarquía). Con <b>/f invite &lt;jugador/a&gt; &lt;rango&gt;</b> eliges con qué rango entra el nuevo miembro, y con <b>/f rank</b> los gestionas. Un rango solo puede gestionar a los rangos inferiores a él.</p>
+		<table width="489" border="1">
+			<tr>
+				<th>Permiso</th><th>Member</th><th>Elder</th><th>Admin</th><th>Owner</th>
+			</tr>
+			<tr><td>Ver poder (/f power)</td><td>✔</td><td>✔</td><td>✔</td><td>✔</td></tr>
+			<tr><td>Invitar jugadores</td><td>✔</td><td>✔</td><td>✔</td><td>✔</td></tr>
+			<tr><td>Ir al hogar (/f home)</td><td>✔</td><td>✔</td><td>✔</td><td>✔</td></tr>
+			<tr><td>Reclamar / liberar territorio</td><td>—</td><td>✔</td><td>✔</td><td>✔</td></tr>
+			<tr><td>Expulsar miembros</td><td>—</td><td>—</td><td>✔</td><td>✔</td></tr>
+			<tr><td>Banear / desbanear</td><td>—</td><td>—</td><td>✔</td><td>✔</td></tr>
+			<tr><td>Gestionar permisos de rangos</td><td>—</td><td>—</td><td>✔</td><td>✔</td></tr>
+			<tr><td>Establecer hogar (/f sethome)</td><td>—</td><td>—</td><td>✔</td><td>✔</td></tr>
+			<tr><td>Modo de unión (joinMode)</td><td>—</td><td>—</td><td>✔</td><td>✔</td></tr>
+			<tr><td>Relaciones (aliados / guerra)</td><td>—</td><td>—</td><td>✔</td><td>✔</td></tr>
+			<tr><td>Cambiar icono de la facción</td><td>—</td><td>—</td><td>—</td><td>✔</td></tr>
+			<tr><td>Renombrar la facción</td><td>—</td><td>—</td><td>—</td><td>✔</td></tr>
+			<tr><td>Transferir la propiedad</td><td>—</td><td>—</td><td>—</td><td>✔</td></tr>
+		</table>
+		<p>
+			<b>Member</b> — rango base: ver poder, invitar y usar el hogar de la facción.<br>
+			<b>Elder</b> — lo de Member + reclamar/liberar territorio (claims).<br>
+			<b>Admin</b> — lo de Elder + expulsar, banear, gestionar permisos, establecer hogar, modo de unión y relaciones.<br>
+			<b>Owner</b> — control total (el creador de la facción): además cambiar icono, renombrar y transferir la propiedad.
+		</p>
+	</div>
+
+	<div class="col-6">
+		<h2><span style="color:blue;">Comandos varios</span></h2>
+		<table width="489" border="1">
+			<tr>
+				<td width="70">/help</td>
+				<td width="403">Comando de ayuda basica.</td>
+			</tr>
+			<tr>
+				<td>/tienda</td>
+				<td>Ser teleportad@ a la tienda de donación del servidor.</td>
+			</tr>
+			<tr>
+				<td>/votar</td>
+				<td>Obtener enlaces para votar y recibir recompensas!</td>
+			</tr>
+			<tr>
+				<td>/list</td>
+				<td>Ver una lista con todos los jugadores conectados.</td>
+			</tr>
+			<tr>
+				<td>/rtp</td>
+				<td>Teletransportarte a una localización aleatoria del mapa (no disponible en el mundo del evento PVP).</td>
+			</tr>
+			<tr>
+				<td>/spawn</td>
+				<td>Te teleporta al spawn de Factions.</td>
+			</tr>
+			<tr>
+				<td>/sethome [nombre]</td>
+				<td>Establece un punto de regreso personal. Opcional especificador de nombre si puedes establecer varios.</td>
+			</tr>
+			<tr>
+				<td>/home [nombre]</td>
+				<td>Regresas a una home personal establecida previamente.</td>
+			</tr>
+			<tr>
+				<td>/delhome [nombre]</td>
+				<td>Retira un punto de regreso personal. Opcional especificador de nombre si hay varios.</td>
+			</tr>
+			<tr>
+				<td>/warps</td>
+				<td>Muestra una lista con los warps disponibles (no todos los warps).</td>
+			</tr>
+			<tr>
+				<td>/warp [warp]</td>
+				<td>Te teleporta al warp que elijas. Si no se especifica nada, te dará una lista, como /warps.</td>
+			</tr>
+			<tr>
+				<td>/recipe [item]</td>
+				<td>Muestra los ingredientes necesarios para crear un objeto determinado.</td>
+			</tr>
+			<tr>
+				<td>/hat</td>
+				<td>Establece como sombrero el objeto que tengas en la mano. ¡IMPORTANTE! Si estableces un stack de items, es posible que solo se te devuelva 1 unidad al quitar tu sombrero, además utilizar objetos raros no es aconsejable debido a posibles perdidas.</td>
+			</tr>
+			<tr>
+				<td>/seen &lt;jugador/a&gt;</td>
+				<td>Muestra datos sobre un/a jugador/a, como su ultima conexión.</td>
+			</tr>
+			<tr>
+				<td>/clearinventory, ci</td>
+				<td>Elimina todos los objetos que lleves encima, en tu inventario. USAR CON EXTREMO CUIDADO</td>
+			</tr>
+			<tr>
+				<td>/tell, msg, m, t, whisper &lt;jugador/a&gt; &lt;mensaje&gt;</td>
+				<td>Manda un mensaje privado a un/a jugador/a.</td>
+			</tr>
+			<tr>
+				<td>/r, /reply, /a, answer &lt;mensaje&gt;</td>
+				<td>Responder rápidamente al último mensaje privado recibido.</td>
+			</tr>
+			<tr>
+				<td>/tpaaccept</td>
+				<td>Aceptar una petición de teleporte (tpa).</td>
+			</tr>
+			<tr>
+				<td>/tpadeny</td>
+				<td>Cancelar/denegar una petición de teleporte (tpa).</td>
+			</tr>
+			<tr>
+				<td>/motd</td>
+				<td>Para revisar el mensaje de bienvenida, recibido al acceder al servidor.</td>
+			</tr>
+			<tr>
+				<td>/afk</td>
+				<td>Establecerse como ausente.</td>
+			</tr>
+			<tr>
+				<td>/suicide</td>
+				<td>Cometer un suicidio. USAR CON EXTREMO CUIDADO</td>
+			</tr>
+			<tr>
+				<td>/skin set &lt;jugador/a&gt;</td>
+				<td>Copiar la skin de un/a jugador/a de Minecraft premium.</td>
+			</tr>
+			<tr>
+				<td>/skin clear</td>
+				<td>Reestablecer tu skin por defecto.</td>
+			</tr>
+			<tr>
+				<td>/skins</td>
+				<td>Abre un menú de selección de skins utilizables.</td>
+			</tr>
+			<tr>
+				<td>/time</td>
+				<td>Muestra la hora interna del juego en el mundo de MithrandirCraft.</td>
+			</tr>
+			<tr>
+				<td>/realname &lt;jugador/a&gt;</td>
+				<td>Muestra el verdadero nombre de un/a jugador/a que se haya establecido un nick (comando de rango de donación).</td>
+			</tr>
+			<tr>
+				<td>/helpop &lt;mensaje&gt;</td>
+				<td>Pide ayuda oficialmente a un OP.</td>
+			</tr>
+			<tr>
+				<td>/ignore &lt;jugador/a&gt;</td>
+				<td>Ignora los mensajes de chat de un jugador.</td>
+			</tr>
+			<tr>
+				<td>/unignore &lt;jugador/a&gt;</td>
+				<td>Elimina al jugador/a de tu lista de ignorados.</td>
+			</tr>
+			<tr>
+				<td>/ignorelist</td>
+				<td>Muestra una lista con todos los/las jugadores/as ignorados.</td>
+			</tr>
+			<tr>
+				<td>/rules [#página]</td>
+				<td>Despliega la normativa del servidor, puedes cambiar la página de las normas añadiendo un numero tras el comando.</td>
+			</tr>
+			<tr>
+				<td>/pay &lt;jugador/a&gt; &lt;cantidad&gt;</td>
+				<td>Paga de tu balance a otro jugador/a, transfiriendole credito.</td>
+			</tr>
+			<tr>
+				<td>/balance</td>
+				<td>Ver la cantidad de credito de que dispones.</td>
+			</tr>
+			<tr>
+				<td>/balancetop</td>
+				<td>Conseguir una lista con el top de jugadores/as mas ricos.</td>
+			</tr>
+			<tr>
+				<td>/sell</td>
+				<td>Opciones para vender objetos a cambio de crédito.</td>
+			</tr>
+			<tr>
+				<td>/worth</td>
+				<td>Comprobar el precio que recibirás por vender un objeto.</td>
+			</tr>
+			<tr>
+				<td height="25">/discord link &lt;código&gt;</td>
+				<td>Tras usar el comando /link &lt;Tu Nombre en Minecraft&gt; en el servidor de discord de MithrandirCraft, se utiliza este comando para intruducir el código de discord, tal y como el bot de discord indica. Puedes usar también los comandos /minecraft y /discord en discord para saber el enlace de una cuenta de discord o de minecraft.</td>
+			</tr>
+			<tr>
+				<td height="25">/discord unlink</td>
+				<td>Ejecuta este comando y tus rangos en el discord de MithrandirCraft no se sincronizarán con Minecraft. Además perderás tus rangos en el discord de MithrandirCraft.</td>
+			</tr>
+		</table>
+	</div>
+</div>
+
+<div class="row">
+	<div class="col-6">
+		<h2><span style="color:orange;">Comandos VIP</span></h2><i>Revisa todas las ventajas en: <a href="https://shop.mithrandircraft.es/">Rangos VIP</a></i>
+		<table width="646" border="1">
+			<tr>
+				<td>/kit avanzado</td>
+				<td>Herramientas y Armaduras: Pala de hierro, pico de hierro, hacha de hierro, hoz de hierro, espada de hierro.</td>
+			</tr>
+			<tr>
+				<td>/depth</td>
+				<td>Muestra a que altura te encuentras.</td>
+			</tr>
+			<tr>
+				<td>/compass</td>
+				<td>Muestra las coordenadas especificas de la dirección a la que miras.</td>
+			</tr>
+			<tr>
+				<td>/workbench</td>
+				<td>Abre una mesa de crafteo estés donde estés, sin necesidad de llevarla encima.</td>
+			</tr>
+			<tr>
+				<td>/getpos</td>
+				<td>Muestra tus coordenadas.</td>
+			</tr>
+		</table>
+	</div>
+
+	<div class="col-6">
+		<h2><span style="color:cyan;">Comandos VIP+</span></h2><i>Revisa todas las ventajas en: <a href="https://shop.mithrandircraft.es/">Rangos VIP+</a></i>
+		<table width="564" border="1">
+			<tr>
+				<td width="92">/kit pro</td>
+				<td width="456">Con herramientas: Pala de diamante, pico de diamante, hacha de hierro, espada de hierro, hoz de diamante, casco de hierro, pechera de hierro, pantalones de hierro, botas de hierro y arco.</td>
+			</tr>
+			<tr>
+				<td>/tpahere &lt;jugador/a&gt;</td>
+				<td>Pedir a un/a jugador/a que se teleporte a tu posición.</td>
+			</tr>
+			<tr>
+				<td>/nick &lt;nombre&gt;</td>
+				<td>Estableze un nick que sustituye a tu nombre, pero puede ser descubierto usando el comando /realname. Compatible con codigos de color básicos.</td>
+			</tr>
+			<tr>
+				<td>/kit color</td>
+				<td>Da un libro con la lista de codigos de color.</td>
+			</tr>
+			<tr>
+				<td>/enderchest</td>
+				<td>Abrir tu enderchest en cualquier sitio.</td>
+			</tr>
+			<tr>
+				<td>/fly</td>
+				<td>Activa el modo vuelo (según los permisos de tu rango).</td>
+			</tr>
+		</table>
+	</div>
+</div>
+
+<div class="row">
+	<div class="col-6">
+		<h2><span style="color:green;">Sistema de contraseñas</span></h2>
+		<table width="570" height="318" border="1">
+			<tr>
+				<td width="198">/register [contraseña] [confirmar contraseña]</td>
+				<td width="356">Registra el nombre con el que has entrado en el servidor, adjudicandole una contraseña de acceso.</td>
+			</tr>
+			<tr>
+				<td>/login [contraseña]</td>
+				<td>Te permite acceder al juego y por tanto moverte e interactuar.</td>
+			</tr>
+			<tr>
+				<td>/logout</td>
+				<td>Te desloguea del juego.</td>
+			</tr>
+			<tr>
+				<td>/changepassword [contraseña vieja] [contraseña nueva]</td>
+				<td>Cambia tu contraseña actual por una de nueva!</td>
+			</tr>
+			<tr>
+				<td>/unregister [contraseña]</td>
+				<td>Desregistra tu nombre en el servidor, de modo que quedará libre y cualquier persona podrá acceder con él registrandose una vez te desconectes.</td>
+			</tr>
+			<tr>
+				<td>/email</td>
+				<td>Comando basico que despliega todos los comandos del sistema de recuperación de contraseñas.</td>
+			</tr>
+			<tr>
+				<td>/email add [tu email] [confirmar tu email]</td>
+				<td>Adjudica un correo electronico a tu nombre de usuario. De este modo podrás usar tu correo para recuperar tu contraseña si la olvidas. Esto no es obligatorio, pero si es muy recomendable.</td>
+			</tr>
+			<tr>
+				<td>/email recovery [tu email preestablecido]</td>
+				<td>Este comando solo funcionará si estás deslogueado. Manda un email a tu correo electronico con una nueva contraseña.</td>
+			</tr>
+			<tr>
+				<td>/email change [viejo email] [nuevo email]</td>
+				<td>Te permite cambiar el antiguo email que especificaste como email principal, por un email nuevo.</td>
+			</tr>
+		</table>
+
+		<br>
+		<h2><span style="color:gold;">Ranking PvP</span></h2>
+		<table width="570" border="1">
+			<tr>
+				<td width="197">/stats</td>
+				<td width="357"><p>Muestra tus estadisticas de PvP.</p></td>
+			</tr>
+			<tr>
+				<td width="197">/stats [jugador/a]</td>
+				<td width="357"><p>Muestra las estadisticas de un/a jugador/a en PvP.</p></td>
+			</tr>
+			<tr>
+				<td width="197">/ladder</td>
+				<td width="357"><p>Muestra el ranking de asesinatos de PvP.</p></td>
+			</tr>
+		</table>
+
+		<br>
+		<h2><span style="color:gray;">Cañones</span></h2>
+		<i>Comando base <b>/cannons</b>. Los cañones se construyen con bloques y se cargan/disparan con clics o redstone; estos comandos los gestionan. Un cañón con coste debe pagarse con <b>/cannons buy</b> antes de poder usarlo.</i>
+		<table width="570" border="1">
+			<tr>
+				<td width="197">/cannons, /cannons commands</td>
+				<td width="357">Muestra todos los comandos de cañones accesibles (ayuda).</td>
+			</tr>
+			<tr>
+				<td>/cannons buy</td>
+				<td>Compra el cañón al que apuntas: paga su coste desde tu balance. Un cañón sin pagar no se puede usar.</td>
+			</tr>
+			<tr>
+				<td>/cannons build</td>
+				<td>Guía de cómo construir un cañón.</td>
+			</tr>
+			<tr>
+				<td>/cannons fire</td>
+				<td>Guía de cómo cargar y disparar un cañón.</td>
+			</tr>
+			<tr>
+				<td>/cannons adjust</td>
+				<td>Guía para apuntar y ajustar el ángulo del cañón.</td>
+			</tr>
+			<tr>
+				<td>/cannons info</td>
+				<td>Muestra la información del cañón: nombre, tipo, dueño, pólvora, proyectil, ángulo, objetivos y lista blanca.</td>
+			</tr>
+			<tr>
+				<td>/cannons list</td>
+				<td>Lista tus cañones.</td>
+			</tr>
+			<tr>
+				<td>/cannons rename</td>
+				<td>Renombra tu cañón.</td>
+			</tr>
+			<tr>
+				<td>/cannons whitelist</td>
+				<td>Gestiona qué jugadores pueden usar tu cañón (lista blanca).</td>
+			</tr>
+			<tr>
+				<td>/cannons observer</td>
+				<td>Modo observador: sigue el proyectil en vuelo (útil para apuntar).</td>
+			</tr>
+			<tr>
+				<td>/cannons claim</td>
+				<td>Reclama los cañones cercanos que te pertenezcan.</td>
+			</tr>
+			<tr>
+				<td>/cannons dismantle</td>
+				<td>Desmantela tu cañón. Solo el dueño puede hacerlo.</td>
+			</tr>
+		</table>
+
+		<br>
+		<h2><span style="color:darkgreen;">Sistema de NPC's vendedores</span></h2>
+		<table width="570" border="1">
+			<tr>
+				<td width="197">/shopkeeper remove</td>
+				<td width="357"><p>Elimina todas tus tiendas, estén donde estén.</p>
+					El comando és ideal para desatascar tiendas bugeadas o inaccesibles.</td>
+			</tr>
+		</table>
+	</div>
+
+	<div class="col-6">
+		<h2><span style="color:green;">Votos</span></h2>
+		<table width="570" height="318" border="1">
+			<tr>
+				<td>/vote help</td>
+				<td>Comando de ayuda general para votos.</td>
+			</tr>
+			<tr>
+				<td>/vote, /vote url</td>
+				<td>Comando basico, abre lista de enlaces para votar.</td>
+			</tr>
+			<tr>
+				<td>/vote gui</td>
+				<td>Muestra la gui de votos con diversas acciones a realizar.</td>
+			</tr>
+			<tr>
+				<td>/vote last</td>
+				<td>Muestra cuando fue la ultima vez que votaste en cada pagina disponible.</td>
+			</tr>
+			<tr>
+				<td>/vote togglebroadcast</td>
+				<td>Activa/Desactiva los avisos globales del sistema de votos, por ejemplo, cuando alguien ha votado.</td>
+			</tr>
+			<tr>
+				<td>/vote next</td>
+				<td>Muestra cuanto tiempo debe pasar para que puedas votar en cada página.</td>
+			</tr>
+			<tr>
+				<td>/vote points</td>
+				<td>Muestra tus puntos de voto.</td>
+			</tr>
+			<tr>
+				<td>/vote Top [#] [Monthly,All,Weekly,Daily]</td>
+				<td>Muestra un top (Del valor que quieras) de votantes all-time (All), mensual (Monthly), semanal (Weekly), o diario (Daily).</td>
+			</tr>
+			<tr>
+				<td>/vote today</td>
+				<td>Muestra en que paginas has votado hoy.</td>
+			</tr>
+			<tr>
+				<td>/vote total [jugador/a]</td>
+				<td>Muestra la cantidad de veces que has votado tu, o quien especifiques.</td>
+			</tr>
+			<tr>
+				<td>/vote total all</td>
+				<td>Muestra la cantidad de veces que ha votado el servidor. Votos acumulados.</td>
+			</tr>
+			<tr>
+				<td>/vote best [jugador/a]</td>
+				<td>Muestra donde votas mas, o donde vota mas quien especifiques.</td>
+			</tr>
+			<tr>
+				<td>/vote streak [jugador/a]</td>
+				<td>Muestra tus mejores rachas de voto, o de quien especifiques.</td>
+			</tr>
+			<tr>
+				<td>/vote Choices</td>
+				<td>En ocasiones por ser uno de los mayores votantes en un cierto periodo de tiempo, puedes ser premiad@. Este comando abre la gui que te permite elegir el kit que prefieras.</td>
+			</tr>
+			<tr>
+				<td>/vote Choices SetPreference [eleccion] [texto] [jugador]</td>
+				<td>Permite establecer una preferencia automatica de recompensa por top votante.</td>
+			</tr>
+		</table>
+
+		<br>
+		<h2><span style="color:hotpink;">Bodas</span></h2>
+		<table width="570" border="1">
+			<tr>
+				<td width="197">/marry help</td>
+				<td width="357"><p>Muestra la ayuda del sistema de bodas.</p>
+			</tr>
+			<tr>
+				<td width="197">/marry list</td>
+				<td width="357"><p>Muestra la lista de jugadores/as casados.</p>
+			</tr>
+			<tr>
+				<td width="197">/marry chattoggle</td>
+				<td width="357"><p>Cambia el chat para que sea privado con tu pareja.</p>
+			</tr>
+			<tr>
+				<td width="197">/marry home</td>
+				<td width="357"><p>Te teletransporta al hogar de tu relacion.</p>
+			</tr>
+			<tr>
+				<td width="197">/marry sethome</td>
+				<td width="357"><p>Establece el hogar de tu relación.</p>
+			</tr>
+			<tr>
+				<td width="197">/marry delhome</td>
+				<td width="357"><p>Elimina el hogar de tu relación.</p>
+			</tr>
+			<tr>
+				<td width="197">/marry tp</td>
+				<td width="357"><p>Te teletransporta a tu pareja.</p>
+			</tr>
+			<tr>
+				<td width="197">/marry listpriests</td>
+				<td width="357"><p>Revela curas conectados. Son requeridos para solicitar la realización de una boda.</p>
+			</tr>
+			<tr>
+				<td width="197">/marry gift</td>
+				<td width="357"><p>Envía a tu pareja el objeto que estés sosteniendo.</p>
+			</tr>
+			<tr>
+				<td width="197">/marry kiss</td>
+				<td width="357"><p>También funciona con shift + click derecho. Da un beso a tu pareja.</p>
+			</tr>
+			<tr>
+				<td width="197">/marry hug</td>
+				<td width="357"><p>Da un abrazo a tu pareja.</p>
+			</tr>
+			<tr>
+				<td width="197">/marry seen</td>
+				<td width="357"><p>Muestra cuando fue vista tu pareja por última vez.</p>
+			</tr>
+			<tr>
+				<td width="197">/marry setcolor</td>
+				<td width="357"><p>Cambia el color de tu relación (el color del corazón que aparece junto a tu nombre).</p>
+			</tr>
+		</table>
+		<h2><span style="color:purple;">Magias</span></h2>
+		<table width="570" border="1">
+			<tr>
+				<td width="197">/mana</td>
+				<td width="357"><p>Muestra tu maná actual. El maná es necesario para lanzar magias.</p>
+			</tr>
+			<tr>
+				<td width="197">/cast &lt;magia&gt;</td>
+				<td width="357"><p>Lanza una magia. Usa <b>/cast list</b> para ver la lista de magias disponibles.</p>
+			</tr>
+		</table>
+	</div>
+</div>

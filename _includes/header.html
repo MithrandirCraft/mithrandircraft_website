@@ -1,0 +1,16 @@
+<!DOCTYPE HTML>
+<html lang="{{ site.lang | default: 'es' }}">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+	<link rel="shortcut icon" href="{{ '/assets/img/favicon.ico' | relative_url }}" />
+	<title>{{ page.title | default: site.title }}</title>
+
+	<meta name="description" content="{{ page.description | default: site.description }}">
+	<link href="{{ '/assets/css/minimal.css' | relative_url }}" rel="stylesheet">
+	<link href="{{ '/assets/css/all.min.css' | relative_url }}" rel="stylesheet">
+</head>
+
+<body>
+	{% include navbar.html %}
+	<div class="container">

@@ -1,0 +1,92 @@
+---
+layout: home
+title: Home
+---
+
+	<!-- Main -->
+	<div class="text-center">
+		<h1>
+			<font color="#78A253">Survival,</font>
+			<font color="IndianRed">KitPvP, 1v1 y BoxPvP</font>
+		</h1>
+
+		<h2>
+			<center>
+				<span class="btn" id="copyText">mithcraft.es</span>
+			</center>
+		</h2>
+		<br/>
+		<p><i>Puerto bedrock <b>19132</b> Network de Servidores <font color="#DAA520"><b><span id="mc-version">cargando...</span></b></font> semipremium.</i>
+			<i><font size=2><font color="#757575"><br>Desde 2012, sin interrupciones. (¡Nombres Premium Reservados!)</font></font></i>
+		</p>
+		<p> players online: <span id="mc-players">cargando...</span>/<span id="mc-max">cargando...</span></p>
+	</div>
+	<br>
+	<hr>
+	<div class="row">
+		<div class="col-7" style="border-right: thin solid #434749;padding-right:3%;margin-right:1%;">
+
+			<h2>Vota por este servidor!</h2>
+
+			<p>Recibirás una llave dentro del juego, que podrás usar para abrir cofres misteriosos!</p>
+			<div class="row">
+				<div class="col-5">
+					<table class="table">
+						<tr><th scope="col"><a target= "blank" href="https://servidoresdeminecraft.es/server/status/jJ1jIa3k/mithcraft.es">ServidoresDeMinecraft</a></th></tr>
+						<tr><th scope="col"><a target="_blank" href="https://www.40servidoresmc.es/mithrandircraft/votar">40ServidoresMC (Verificar con /votar40)</a></th></tr>
+					</table>
+				</div>
+				<div class="col-5">
+					<table class="table">
+						<tr><th scope="col"><a target="_blank" href="http://minecraft-mp.com/server/35093/vote/">Minecraft MP</a></th></tr>
+						<tr><th scope="col"><a target="_blank" href="http://www.planetminecraft.com/server/942320611725585/vote">PlanetMinecraft</a></th></tr>
+						<tr><th scope="col"><a target="_blank" href="https://es.namemc.com/server/play.mithrandircraft.es">NameMC</a></th></tr>
+					</table>
+				</div>
+			</div>
+			<br>
+			<hr>
+			<h3>Hora del servidor (España - Madrid)</h3><br>
+ 			<center><iframe src="https://free.timeanddate.com/clock/i53sraii/n141/tles4/fs42/tct/pct/ftb/pa12/ta1" frameborder="0" width="320" height="72" allowTransparency="true"></iframe></center>
+
+		</div>
+
+		<div class="col-5">
+			<iframe src="https://discord.com/widget?id=227831003563950080&theme=dark" width=100% height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>
+			<br>
+			<br>
+			<h3>Siguenos en redes sociales</h3>
+			<div class="row">
+				<div class="col-2"><a href="https://www.facebook.com/Mithrandircraft"><img class="mini" src="{{ '/images/social/facebook.png' | relative_url }}"></a></div>
+				<div class="col-2"><a href="https://twitter.com/mithrandircraft"><img  class="mini" src="{{ '/images/social/twitter.png' | relative_url }}"></a></div>
+				<div class="col-2"><a href="https://www.instagram.com/mithrandircraftmc/"><img  class="mini" src="{{ '/images/social/instagram.png' | relative_url }}"></a></div>
+				<div class="col-2"><a href="https://www.youtube.com/user/MithrandirCraft"><img class="mini" src="{{ '/images/social/youtube.png' | relative_url }}"></a></div>
+			</div>
+		</div><!-- col-8 -->
+	</div><!-- row -->
+
+<script>
+  (function () {
+    var endpoint = {{ site.data.endpoints.minecraft_status | jsonify }};
+    fetch(endpoint)
+      .then(function (response) { return response.json(); })
+      .then(function (data) {
+        var version = data.version;
+        if (version && typeof version === 'object') {
+          version = version.name || version.clean || '';
+        }
+        document.getElementById('mc-version').textContent = version || 'desconocida';
+
+        if (data.players) {
+          document.getElementById('mc-players').textContent = data.players.online != null ? data.players.online : '?';
+          document.getElementById('mc-max').textContent = data.players.max != null ? data.players.max : '?';
+        }
+      })
+      .catch(function (error) {
+        console.error('No se pudo consultar el estado del servidor:', error);
+        document.getElementById('mc-version').textContent = 'desconocida';
+        document.getElementById('mc-players').textContent = '?';
+        document.getElementById('mc-max').textContent = '?';
+      });
+  })();
+</script>

@@ -1,0 +1,14 @@
+<!-- Banner -->
+<a href="https://www.mithrandircraft.es">
+	<img id="site-banner" class="center" width="100%" src="{{ '/images/banners/banner.jpg' | relative_url }}" alt="MithrandirCraft">
+</a>
+<script>
+  (function () {
+    var banners = {{ site.data.banners | jsonify }};
+    var image = document.getElementById('site-banner');
+    if (image && banners.length) {
+      var pick = banners[Math.floor(Math.random() * banners.length)];
+      image.src = {{ '/images/banners/' | relative_url | jsonify }} + pick;
+    }
+  })();
+</script>

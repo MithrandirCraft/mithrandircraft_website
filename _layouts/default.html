@@ -1,0 +1,13 @@
+---
+layout: null
+---
+{% include header.html %}
+{% if page.nav == 'main' %}{% include nav.html %}{% elsif page.nav == 'survival' %}{% include nav-survival.html %}{% elsif page.nav == 'factions' %}{% include nav-factions.html %}{% elsif page.nav == 'boxpvp' %}{% include nav-boxpvp.html %}{% endif %}
+<div style="margin-top:115px"></div>
+
+{{ content }}
+
+{% include footer.html %}
+	</div>
+</body>
+</html>

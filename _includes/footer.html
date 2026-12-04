@@ -1,0 +1,70 @@
+<!-- Footer -->
+<footer style=" padding: 20px 0;">
+  <div class="row clearfix" style="max-width: 1200px; margin: 0 auto;">
+
+    <div class="col-3">
+      <center><h4>Apartados</h4></center>
+      <ul>
+        <li><a href="{{ '/' | relative_url }}" style="text-decoration: none; color: #333;">Inicio</a></li>
+        <li><a href="{{ '/survival/' | relative_url }}" style="text-decoration: none; color: #333;">Survial</a></li>
+        <li><a href="{{ '/boxpvp/' | relative_url }}" style="text-decoration: none; color: #333;">Boxpvp</a></li>
+      </ul>
+    </div>
+
+    <div class="col-3">
+      <center><h4></h4></center>
+      <ul>
+        <li><a href="#" style="text-decoration: none; color: #333;"></a></li>
+        <li><a href="#" style="text-decoration: none; color: #333;"></a></li>
+        <li><a href="#" style="text-decoration: none; color: #333;"></a></li>
+      </ul>
+    </div>
+
+    <div class="col-3">
+      <center><h4>Social</h4></center>
+      <ul>
+        <li><a href="https://twitter.com/mithrandircraft" style="text-decoration: none; color: #333;">Twitter</a></li>
+        <li><a href="https://www.facebook.com/Mithrandircraft" style="text-decoration: none; color: #333;">Facebook</a></li>
+        <li><a href="https://www.instagram.com/mithrandircraftmc/" style="text-decoration: none; color: #333;">Instagram</a></li>
+        <li><a href="https://www.youtube.com/user/MithrandirCraft" style="text-decoration: none; color: #333;">Youtube</a></li>
+      </ul>
+    </div>
+
+    <div class="col-3">
+			<center><h4>Agradecimientos</h4></center>
+			<ul>
+				<li><a href="#" style="text-decoration: none; color: #333;">Beemo</a></li>
+				<li><a href="#" style="text-decoration: none; color: #333;">junaidjd43</a></li>
+				<li><a href="#" style="text-decoration: none; color: #333;">@Mangonels_</a></li>
+				<li><a href="#" style="text-decoration: none; color: #333;">dghzdesign</a></li>
+			</ul>
+		</div>
+	</div>
+</footer>
+
+<script>
+  var copyText = document.getElementById('copyText');
+  if (copyText) {
+    copyText.addEventListener('click', function() {
+      navigator.clipboard.writeText(this.textContent)
+        .then(() => {
+          alert('Texto Copiado!');
+        })
+        .catch(err => {
+          console.error('Failed to copy text: ', err);
+          alert('Copy failed!');
+        });
+    });
+  }
+</script>
+
+<script src="https://www.google-analytics.com/analytics.js" async=""></script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-53895125-1', 'auto');
+  ga('send', 'pageview');
+</script>

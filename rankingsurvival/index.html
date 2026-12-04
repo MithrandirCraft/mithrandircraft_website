@@ -1,0 +1,58 @@
+---
+layout: default
+title: "Ranking de Survival"
+nav: survival
+published: false
+---
+<!-- Main -->
+<div class="text-center">
+	<h1>Ranking</h1>
+	<p>Según cantidad de asesinatos en cualquier mundo de Survival.</p>
+	<p>Reset trimestral a partir del 1 de Enero de cada año.</p>
+</div>
+<h2 id="cargando">Cargando Ranking...</h2>
+<table id="tabla-stats" style='background:rgba(255,255,255,.75); display: none;'>
+	<tr>
+		<th>#RANK</th>
+		<th>Nombre</th>
+		<th>Asesinatos</th>
+		<th>Muertes</th>
+	</tr>
+</table>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    fetch('{{ site.data.endpoints.consultas }}/pvpstats?key={{ site.data.endpoints.consultas_key }}')
+      .then(response => response.text())
+      .then(responseText => {
+        const stats = JSON.parse(responseText);
+        const tabla = document.getElementById('tabla-stats');
+        const cargando = document.getElementById('cargando');
+
+        stats.forEach((player, index) => {
+          const newRow = tabla.insertRow();
+
+          let cell = newRow.insertCell();
+          cell.textContent = index + 1;
+
+          cell = newRow.insertCell();
+          cell.innerHTML = `<img src='https://cravatar.eu/avatar/${player.name}'/> ${player.name}`;
+
+          cell = newRow.insertCell();
+          cell.textContent = player.kills;
+
+          cell = newRow.insertCell();
+          cell.textContent = player.deaths;
+        });
+
+        tabla.style.display = ''; // Or 'table' depending on your CSS
+        cargando.style.display = 'none';
+      })
+      .catch(error => {
+        console.error('There was an error fetching the data:', error);
+        const cargando = document.getElementById('cargando');
+        cargando.style.display = 'none';
+        // Optionally display an error message to the user
+      });
+  });
+</script>
