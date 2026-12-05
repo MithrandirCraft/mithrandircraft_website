@@ -1,7 +1,7 @@
 title: MithrandirCraft
 description: Servidor de Minecraft survival pvp, con minijuegos. Network española.
-url: https://www.mithrandircraft.es
-baseurl: ""
+url: https://mithrandircraft.github.io
+baseurl: "/mithrandircraft_website"
 lang: es
 
 markdown: kramdown

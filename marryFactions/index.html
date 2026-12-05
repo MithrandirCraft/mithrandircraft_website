@@ -96,7 +96,7 @@ published: false
       const nuevaPareja = `
       <tr>
         <td><img src='https://cravatar.eu/avatar/${pareja.player1Name}'/> &nbsp;${pareja.player1Name}</td>
-        <td><img src='/images/Heart.png'/></td>
+        <td><img src='{{ '/images/Heart.png' | relative_url }}'/></td>
         <td><img src='https://cravatar.eu/avatar/${pareja.player2Name}'/> &nbsp;${pareja.player2Name}</td>
         <td><img src='https://cravatar.eu/avatar/${pareja.priestName}'/> &nbsp;${pareja.priestName}</td>
       </tr>

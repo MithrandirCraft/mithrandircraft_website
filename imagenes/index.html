@@ -4,7 +4,7 @@ title: "Imágenes"
 nav: main
 ---
 <!-- Gallery styles -->
-<link rel="stylesheet" href="/assets/css/photoswipe.min.css">
+<link rel="stylesheet" href="{{ '/assets/css/photoswipe.min.css' | relative_url }}">
 <style>
   #my-gallery {
   width: 100%;
@@ -67,4 +67,4 @@ nav: main
     });
     lightbox.init();
 </script>
-<script src="/assets/js/masonry.pkgd.min.js"></script>
+<script src="{{ '/assets/js/masonry.pkgd.min.js' | relative_url }}"></script>
